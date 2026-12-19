@@ -1,0 +1,894 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-19",
+  "epistemicPolicy": "verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence, not independent grading certificates.",
+  "capabilities": [
+    {
+      "id": "capability:venture-research",
+      "type": "capability",
+      "name": "Startup Investment Research",
+      "description": "Quarterly research, structuring and publication of funding rounds for TUM-linked startups. Independent work, not an institutional publication.",
+      "demonstratedByIds": [
+        "project:tum-startup-investment-snapshot",
+        "role:snapshot-publisher"
+      ],
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot",
+        "evidence:snapshot-q1-2025",
+        "evidence:snapshot-q2-2025",
+        "evidence:snapshot-q3-2025",
+        "evidence:snapshot-q4-2025",
+        "evidence:snapshot-q1-2026",
+        "evidence:snapshot-q2-2026"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-tum-startup-investment-snapshot"
+      ],
+      "demonstratedBy": [
+        {
+          "id": "project:tum-startup-investment-snapshot",
+          "type": "project",
+          "name": "TUM-linked Startup Investment Snapshot",
+          "kind": "publication",
+          "alternateNames": [
+            {
+              "name": "TUM Startup Investment Snapshot",
+              "note": "Alternative name supplied by Johannes; independently initiated, not an institutional publication."
+            },
+            {
+              "name": "TUM Quarterly Investment Report",
+              "note": "Descriptive alternative supplied by Johannes; not published or endorsed by TUM."
+            }
+          ],
+          "canonicalPath": "/work/tum-startup-investment-snapshot",
+          "summary": "An independent quarterly report on the funding rounds of startups connected to TUM, published on Johannes's personal LinkedIn profile.",
+          "period": {
+            "start": "2024-12",
+            "end": "present"
+          },
+          "endorsementStatus": "independent_no_institutional_endorsement",
+          "endorsementNote": "Independently initiated and published. No institutional endorsement by TUM.",
+          "clientDisclosure": "not_applicable",
+          "organizationId": null,
+          "teamSize": null,
+          "locationId": "place:munich",
+          "activities": [
+            "Research funding rounds each quarter",
+            "Collect founder statements for publication in the report",
+            "Compile and publish each edition on LinkedIn"
+          ],
+          "metrics": [
+            {
+              "label": "Editions",
+              "value": 6,
+              "unit": "editions",
+              "approximate": false,
+              "bound": "exact",
+              "asOf": "2026-12",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-tum-startup-investment-snapshot"
+              ]
+            },
+            {
+              "label": "Funding rounds covered",
+              "value": 168,
+              "unit": "rounds",
+              "approximate": false,
+              "bound": "exact",
+              "asOf": "2026-12",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-tum-startup-investment-snapshot"
+              ]
+            },
+            {
+              "label": "Readers per edition",
+              "value": 7500,
+              "unit": "readers",
+              "approximate": true,
+              "bound": "exact",
+              "asOf": "2026-12",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-tum-startup-investment-snapshot"
+              ]
+            },
+            {
+              "label": "Latest known edition, rounds",
+              "value": 33,
+              "unit": "rounds",
+              "approximate": false,
+              "bound": "exact",
+              "asOf": "2026-12",
+              "epistemicStatus": "owner_confirmed",
+              "sourceIds": [
+                "source:owner-statement-2026-12-10",
+                "source:page-tum-startup-investment-snapshot"
+              ]
+            },
+            {
+              "label": "Latest known edition, funding",
+              "value": 650000000,
+              "unit": "USD",
+              "approximate": false,
+              "bound": "more_than",
+              "asOf": "2026-12",
+              "epistemicStatus": "owner_confirmed",
+              "sourceIds": [
+                "source:owner-statement-2026-12-10",
+                "source:page-tum-startup-investment-snapshot"
+              ]
+            }
+          ],
+          "findings": [],
+          "technologyIds": [],
+          "topicIds": [
+            "topic:startup-funding"
+          ],
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-tum-startup-investment-snapshot"
+          ]
+        },
+        {
+          "id": "role:snapshot-publisher",
+          "type": "role",
+          "name": "Founder & Publisher",
+          "title": "Founder & Publisher",
+          "organizationId": null,
+          "period": {
+            "start": "2024-12",
+            "end": "present"
+          },
+          "projectIds": [
+            "project:tum-startup-investment-snapshot"
+          ],
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-about"
+          ]
+        }
+      ],
+      "evidenceChain": [
+        {
+          "evidence": {
+            "id": "evidence:tum-startup-investment-snapshot",
+            "type": "evidence",
+            "name": "TUM-linked Startup Investment Snapshot case study",
+            "kind": "case_study_page",
+            "url": "https://johanneskask.com/work/tum-startup-investment-snapshot",
+            "supports": [
+              "project:tum-startup-investment-snapshot",
+              "capability:venture-research",
+              "role:snapshot-publisher",
+              "achievement:snapshot-six-editions",
+              "topic:startup-funding"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:page-tum-startup-investment-snapshot"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:page-tum-startup-investment-snapshot",
+              "type": "source",
+              "name": "Case study, tum-startup-investment-snapshot",
+              "kind": "public_page",
+              "url": "https://johanneskask.com/work/tum-startup-investment-snapshot",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "evidence": {
+            "id": "evidence:snapshot-q1-2025",
+            "type": "evidence",
+            "name": "Snapshot q1-2025",
+            "kind": "published_edition",
+            "url": "https://lnkd.in/p/gdgRZsfx",
+            "supports": [
+              "project:tum-startup-investment-snapshot",
+              "capability:venture-research",
+              "achievement:snapshot-six-editions"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:snapshot-q1-2025"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:snapshot-q1-2025",
+              "type": "source",
+              "name": "Snapshot q1-2025",
+              "kind": "public_post",
+              "url": "https://lnkd.in/p/gdgRZsfx",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "evidence": {
+            "id": "evidence:snapshot-q2-2025",
+            "type": "evidence",
+            "name": "Snapshot q2-2025",
+            "kind": "published_edition",
+            "url": "https://lnkd.in/p/gCvpz-Gb",
+            "supports": [
+              "project:tum-startup-investment-snapshot",
+              "capability:venture-research",
+              "achievement:snapshot-six-editions"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:snapshot-q2-2025"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:snapshot-q2-2025",
+              "type": "source",
+              "name": "Snapshot q2-2025",
+              "kind": "public_post",
+              "url": "https://lnkd.in/p/gCvpz-Gb",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "evidence": {
+            "id": "evidence:snapshot-q3-2025",
+            "type": "evidence",
+            "name": "Snapshot q3-2025",
+            "kind": "published_edition",
+            "url": "https://lnkd.in/p/gMwsFYGJ",
+            "supports": [
+              "project:tum-startup-investment-snapshot",
+              "capability:venture-research",
+              "achievement:snapshot-six-editions"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:snapshot-q3-2025"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:snapshot-q3-2025",
+              "type": "source",
+              "name": "Snapshot q3-2025",
+              "kind": "public_post",
+              "url": "https://lnkd.in/p/gMwsFYGJ",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "evidence": {
+            "id": "evidence:snapshot-q4-2025",
+            "type": "evidence",
+            "name": "Snapshot q4-2025",
+            "kind": "published_edition",
+            "url": "https://lnkd.in/p/gwWEuh9T",
+            "supports": [
+              "project:tum-startup-investment-snapshot",
+              "capability:venture-research",
+              "achievement:snapshot-six-editions"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:snapshot-q4-2025"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:snapshot-q4-2025",
+              "type": "source",
+              "name": "Snapshot q4-2025",
+              "kind": "public_post",
+              "url": "https://lnkd.in/p/gwWEuh9T",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "evidence": {
+            "id": "evidence:snapshot-q1-2026",
+            "type": "evidence",
+            "name": "Snapshot q1-2026",
+            "kind": "published_edition",
+            "url": "https://lnkd.in/p/g7Ys55SK",
+            "supports": [
+              "project:tum-startup-investment-snapshot",
+              "capability:venture-research",
+              "achievement:snapshot-six-editions"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:snapshot-q1-2026"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:snapshot-q1-2026",
+              "type": "source",
+              "name": "Snapshot q1-2026",
+              "kind": "public_post",
+              "url": "https://lnkd.in/p/g7Ys55SK",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "evidence": {
+            "id": "evidence:snapshot-q2-2026",
+            "type": "evidence",
+            "name": "Snapshot q2-2026",
+            "kind": "published_edition",
+            "url": "https://lnkd.in/p/gqyGuGSf",
+            "supports": [
+              "project:tum-startup-investment-snapshot",
+              "capability:venture-research",
+              "achievement:snapshot-six-editions"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:snapshot-q2-2026"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:snapshot-q2-2026",
+              "type": "source",
+              "name": "Snapshot q2-2026",
+              "kind": "public_post",
+              "url": "https://lnkd.in/p/gqyGuGSf",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capability:founder-sourcing",
+      "type": "capability",
+      "name": "Venture Sourcing & Ecosystem Data Structuring",
+      "description": "Startup and investor database structuring and scouting infrastructure demonstrated in a team project study, not a professional investment role.",
+      "demonstratedByIds": [
+        "project:young-founders-fund",
+        "role:yff-project-study"
+      ],
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ],
+      "demonstratedBy": [
+        {
+          "id": "project:young-founders-fund",
+          "type": "project",
+          "name": "Young Founders Fund × TUM Project Study",
+          "kind": "project_study",
+          "alternateNames": [
+            {
+              "name": "Venture Ops Nexus",
+              "note": "Alternative initiative name; the canonical project is the graded project study."
+            }
+          ],
+          "canonicalPath": "/work/young-founders-fund",
+          "summary": "A team of three built databases and scouting tools for a fund investing in founders under 26.",
+          "period": {
+            "start": "2026-03",
+            "end": "2026-06"
+          },
+          "endorsementStatus": "academic_coursework_graded",
+          "endorsementNote": "A graded academic project study; this does not imply institutional endorsement of the fund.",
+          "clientDisclosure": "not_applicable",
+          "organizationId": "organization:young-founders-fund",
+          "teamSize": 3,
+          "locationId": "place:munich",
+          "activities": [
+            "Structure the DACH startup database",
+            "Build the investor and LP database",
+            "Connect scouting submissions to Attio with a Chrome extension for LinkedIn Sales Navigator",
+            "Interview scouts and more than ten founders",
+            "Develop a Founder Handbook and FounderOS, a founder support hub based on a custom GPT"
+          ],
+          "metrics": [
+            {
+              "label": "DACH startups",
+              "value": 10719,
+              "unit": "startups",
+              "approximate": false,
+              "bound": "exact",
+              "asOf": "2026-12",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-young-founders-fund"
+              ]
+            },
+            {
+              "label": "Startups with identified founders",
+              "value": 60,
+              "unit": "percent",
+              "approximate": true,
+              "bound": "exact",
+              "asOf": "2026-12",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-young-founders-fund"
+              ]
+            },
+            {
+              "label": "Investor organisations",
+              "value": 13000,
+              "unit": "organisations",
+              "approximate": false,
+              "bound": "more_than",
+              "asOf": "2026-12",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-young-founders-fund"
+              ]
+            },
+            {
+              "label": "People in investor database",
+              "value": 31000,
+              "unit": "people",
+              "approximate": false,
+              "bound": "more_than",
+              "asOf": "2026-12",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-young-founders-fund"
+              ]
+            },
+            {
+              "label": "Founder interviews",
+              "value": 10,
+              "unit": "interviews",
+              "approximate": false,
+              "bound": "more_than",
+              "asOf": "2026-12",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-young-founders-fund"
+              ]
+            }
+          ],
+          "findings": [],
+          "technologyIds": [
+            "technology:attio",
+            "technology:chrome-extension",
+            "technology:custom-gpt"
+          ],
+          "topicIds": [
+            "topic:founder-sourcing"
+          ],
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-young-founders-fund"
+          ]
+        },
+        {
+          "id": "role:yff-project-study",
+          "type": "role",
+          "name": "Project Study, Venture Operations and Infrastructure",
+          "title": "Project Study, Venture Operations and Infrastructure",
+          "organizationId": "organization:young-founders-fund",
+          "period": {
+            "start": "2026-03",
+            "end": "2026-06"
+          },
+          "projectIds": [
+            "project:young-founders-fund"
+          ],
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-about"
+          ]
+        }
+      ],
+      "evidenceChain": [
+        {
+          "evidence": {
+            "id": "evidence:young-founders-fund",
+            "type": "evidence",
+            "name": "Young Founders Fund × TUM Project Study case study",
+            "kind": "case_study_page",
+            "url": "https://johanneskask.com/work/young-founders-fund",
+            "supports": [
+              "project:young-founders-fund",
+              "capability:founder-sourcing",
+              "role:yff-project-study",
+              "achievement:yff-grade",
+              "technology:attio",
+              "technology:chrome-extension",
+              "technology:custom-gpt",
+              "topic:founder-sourcing"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:page-young-founders-fund"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:page-young-founders-fund",
+              "type": "source",
+              "name": "Case study, young-founders-fund",
+              "kind": "public_page",
+              "url": "https://johanneskask.com/work/young-founders-fund",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capability:market-research",
+      "type": "capability",
+      "name": "Quantitative Financial & Market Structure Analysis",
+      "description": "A paper-only, read-only scanner comparing market discovery, contracts, resolution rules, order books and profitability after fees. It never places trades; no verified net-positive result so far.",
+      "demonstratedByIds": [
+        "project:prediction-market-research"
+      ],
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-prediction-market-research"
+      ],
+      "demonstratedBy": [
+        {
+          "id": "project:prediction-market-research",
+          "type": "project",
+          "name": "Prediction Market Research",
+          "kind": "research_project",
+          "alternateNames": [],
+          "canonicalPath": "/work/prediction-market-research",
+          "summary": "An independent paper-only scanner comparing Polymarket and Kalshi. It observes and never places trades.",
+          "period": null,
+          "endorsementStatus": "independent_no_institutional_endorsement",
+          "endorsementNote": "Independent research, not endorsed by TUM or Tsinghua University.",
+          "clientDisclosure": "not_applicable",
+          "organizationId": null,
+          "teamSize": null,
+          "locationId": null,
+          "activities": [
+            "Discover markets",
+            "Match equivalent contracts",
+            "Compare resolution rules",
+            "Analyse order books",
+            "Calculate profitability after fees",
+            "Observe and record prices"
+          ],
+          "metrics": [],
+          "findings": [
+            {
+              "statement": "So far, every observed positive price gap disappeared after fees; no verified net-positive result.",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-prediction-market-research"
+              ]
+            }
+          ],
+          "technologyIds": [
+            "technology:python"
+          ],
+          "topicIds": [
+            "topic:prediction-markets"
+          ],
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-prediction-market-research"
+          ]
+        }
+      ],
+      "evidenceChain": [
+        {
+          "evidence": {
+            "id": "evidence:prediction-market-research",
+            "type": "evidence",
+            "name": "Prediction Market Research case study",
+            "kind": "case_study_page",
+            "url": "https://johanneskask.com/work/prediction-market-research",
+            "supports": [
+              "project:prediction-market-research",
+              "capability:market-research",
+              "technology:python",
+              "topic:prediction-markets"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:page-prediction-market-research"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:page-prediction-market-research",
+              "type": "source",
+              "name": "Case study, prediction-market-research",
+              "kind": "public_page",
+              "url": "https://johanneskask.com/work/prediction-market-research",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capability:process-modelling",
+      "type": "capability",
+      "name": "Process Modelling & Business Consulting",
+      "description": "BPMN 2.0 current-process modelling, collaborative target-process design and evaluation of four software demos in a team of five for an anonymised client.",
+      "demonstratedByIds": [
+        "project:process-intelligence",
+        "role:jms-consultant"
+      ],
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-process-intelligence"
+      ],
+      "demonstratedBy": [
+        {
+          "id": "project:process-intelligence",
+          "type": "project",
+          "name": "Process Optimisation",
+          "kind": "client_project",
+          "alternateNames": [
+            {
+              "name": "Process Intelligence",
+              "note": "Alternative project description; the client remains anonymous."
+            }
+          ],
+          "canonicalPath": "/work/process-intelligence",
+          "summary": "A team of five at Junior Management Solutions mapped current processes and designed a target process for an anonymised client.",
+          "period": {
+            "start": "2023-10",
+            "end": "2024-04"
+          },
+          "endorsementStatus": "not_applicable",
+          "endorsementNote": "Client work through Junior Management Solutions e.V.; the client is not identified.",
+          "clientDisclosure": "anonymised",
+          "organizationId": "organization:junior-management-solutions",
+          "teamSize": 5,
+          "locationId": null,
+          "activities": [
+            "Map current processes in BPMN 2.0 through CFO and head-of-sales interviews",
+            "Develop the target process with the team in a workshop and design sprint",
+            "Define software requirements",
+            "Evaluate four software options with demo versions and discuss them with the client's IT"
+          ],
+          "metrics": [
+            {
+              "label": "Software options tested",
+              "value": 4,
+              "unit": "options",
+              "approximate": false,
+              "bound": "exact",
+              "asOf": "2026-12",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-process-intelligence"
+              ]
+            }
+          ],
+          "findings": [
+            {
+              "statement": "The team handed over the current-process picture, a target process developed with the client and tested software options to unify processes and data.",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-process-intelligence"
+              ]
+            }
+          ],
+          "technologyIds": [
+            "technology:bpmn"
+          ],
+          "topicIds": [
+            "topic:process-optimisation"
+          ],
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-process-intelligence"
+          ]
+        },
+        {
+          "id": "role:jms-consultant",
+          "type": "role",
+          "name": "Consultant",
+          "title": "Consultant",
+          "organizationId": "organization:junior-management-solutions",
+          "period": {
+            "start": "2023-10",
+            "end": "2025-05"
+          },
+          "projectIds": [
+            "project:process-intelligence"
+          ],
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-about"
+          ]
+        }
+      ],
+      "evidenceChain": [
+        {
+          "evidence": {
+            "id": "evidence:process-intelligence",
+            "type": "evidence",
+            "name": "Process Optimisation case study",
+            "kind": "case_study_page",
+            "url": "https://johanneskask.com/work/process-intelligence",
+            "supports": [
+              "project:process-intelligence",
+              "capability:process-modelling",
+              "role:jms-consultant",
+              "technology:bpmn",
+              "topic:process-optimisation"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:page-process-intelligence"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:page-process-intelligence",
+              "type": "source",
+              "name": "Case study, process-intelligence",
+              "kind": "public_page",
+              "url": "https://johanneskask.com/work/process-intelligence",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capability:marketing",
+      "type": "capability",
+      "name": "Campus Recruiting & Marketing Leadership",
+      "description": "Campus recruiting, university marketing and social media team leadership at Academy Consult. One application record held for two semesters; no application count is published.",
+      "demonstratedByIds": [
+        "project:academy-consult",
+        "role:academy-university-marketing",
+        "role:academy-social-media"
+      ],
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-academy-consult"
+      ],
+      "demonstratedBy": [
+        {
+          "id": "project:academy-consult",
+          "type": "project",
+          "name": "Academy Consult München e.V.",
+          "kind": "organisation_work",
+          "alternateNames": [],
+          "canonicalPath": "/work/academy-consult",
+          "summary": "University marketing, campus recruiting and social media leadership at a student consultancy.",
+          "period": {
+            "start": "2025-05",
+            "end": "present"
+          },
+          "endorsementStatus": "not_applicable",
+          "endorsementNote": "Work within the named student consultancy.",
+          "clientDisclosure": "not_applicable",
+          "organizationId": "organization:academy-consult",
+          "teamSize": null,
+          "locationId": "place:munich",
+          "activities": [
+            "Lead university marketing and campus recruiting",
+            "Lead the social media team",
+            "Introduce the team to Figma and hand over best practices"
+          ],
+          "metrics": [],
+          "findings": [
+            {
+              "statement": "A recruitment campaign set an application record that held for two semesters.",
+              "epistemicStatus": "verified_public",
+              "sourceIds": [
+                "source:page-academy-consult"
+              ]
+            }
+          ],
+          "technologyIds": [
+            "technology:figma"
+          ],
+          "topicIds": [
+            "topic:recruiting"
+          ],
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-academy-consult"
+          ]
+        },
+        {
+          "id": "role:academy-university-marketing",
+          "type": "role",
+          "name": "Team Lead University Marketing",
+          "title": "Team Lead University Marketing",
+          "organizationId": "organization:academy-consult",
+          "period": {
+            "start": "2025-09",
+            "end": "2025-10"
+          },
+          "projectIds": [
+            "project:academy-consult"
+          ],
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-about"
+          ]
+        },
+        {
+          "id": "role:academy-social-media",
+          "type": "role",
+          "name": "Team Lead Social Media",
+          "title": "Team Lead Social Media",
+          "organizationId": "organization:academy-consult",
+          "period": {
+            "start": "2025-10",
+            "end": "2026-05"
+          },
+          "projectIds": [
+            "project:academy-consult"
+          ],
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-about"
+          ]
+        }
+      ],
+      "evidenceChain": [
+        {
+          "evidence": {
+            "id": "evidence:academy-consult",
+            "type": "evidence",
+            "name": "Academy Consult München e.V. case study",
+            "kind": "case_study_page",
+            "url": "https://johanneskask.com/work/academy-consult",
+            "supports": [
+              "project:academy-consult",
+              "capability:marketing",
+              "role:academy-consultant",
+              "role:academy-university-marketing",
+              "role:academy-social-media",
+              "achievement:academy-record",
+              "technology:figma",
+              "topic:recruiting"
+            ],
+            "epistemicStatus": "verified_public",
+            "sourceIds": [
+              "source:page-academy-consult"
+            ]
+          },
+          "sources": [
+            {
+              "id": "source:page-academy-consult",
+              "type": "source",
+              "name": "Case study, academy-consult",
+              "kind": "public_page",
+              "url": "https://johanneskask.com/work/academy-consult",
+              "retrieved": "2026-12-10"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

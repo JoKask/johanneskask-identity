@@ -1,0 +1,474 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-19",
+  "epistemicPolicy": "verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence, not independent grading certificates.",
+  "person": {
+    "id": "person:johannes-kask",
+    "type": "person",
+    "name": "Johannes Kask",
+    "givenName": "Johannes",
+    "familyName": "Kask",
+    "description": "Management and Technology student at the Technical University of Munich and visiting student at Tsinghua University in Beijing.",
+    "url": "https://johanneskask.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/jkask",
+      "https://github.com/JoKask/johanneskask-identity"
+    ],
+    "homeBaseId": "place:munich",
+    "epistemicStatus": "verified_public",
+    "sourceIds": [
+      "source:page-home",
+      "source:page-about"
+    ]
+  },
+  "homeBase": {
+    "id": "place:munich",
+    "type": "place",
+    "name": "Munich, Germany",
+    "country": "Germany",
+    "city": "Munich",
+    "kind": "home_base",
+    "context": "Home base. Studies at the Technical University of Munich and most project work.",
+    "period": {
+      "start": "2024-10",
+      "end": "present"
+    },
+    "epistemicStatus": "verified_public",
+    "sourceIds": [
+      "source:page-about"
+    ]
+  },
+  "education": [
+    {
+      "id": "education:tum-management-and-technology",
+      "type": "education",
+      "name": "B.Sc. Management and Technology, Technical University of Munich",
+      "institutionId": "institution:tum",
+      "programmeKind": "degree",
+      "degree": "B.Sc.",
+      "programme": "Management and Technology",
+      "department": null,
+      "focus": {
+        "statement": "Computer Engineering focus",
+        "epistemicStatus": "owner_confirmed",
+        "sourceIds": [
+          "source:owner-statement-2026-12-10",
+          "source:page-about"
+        ]
+      },
+      "period": {
+        "start": "2024-10",
+        "end": "2027-09"
+      },
+      "isExchangeProgramme": false,
+      "grade": {
+        "value": 1.8,
+        "scale": "German, 1.0 (best) to 5.0 (fail)"
+      },
+      "modules": [
+        {
+          "name": "Entrepreneurship",
+          "grade": 1
+        },
+        {
+          "name": "Investment and Financial Management",
+          "grade": 1
+        },
+        {
+          "name": "Microeconomics",
+          "grade": 1.3
+        }
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "education:tsinghua-general-scholar-economics",
+      "type": "education",
+      "name": "Visiting Student, General Scholar in Economics, Tsinghua University",
+      "institutionId": "institution:tsinghua",
+      "programmeKind": "independent_visiting_study",
+      "degree": null,
+      "programme": "General Scholar in Economics",
+      "department": "School of Economics and Management",
+      "focus": {
+        "statement": "Hosted at the School of Economics and Management (SEM)",
+        "epistemicStatus": "owner_confirmed",
+        "sourceIds": [
+          "source:owner-statement-2026-12-10",
+          "source:page-about"
+        ]
+      },
+      "arrangement": "Independent visiting study arranged by Johannes himself. It is not an exchange programme.",
+      "period": {
+        "start": "2026-09",
+        "end": "2027-01"
+      },
+      "isExchangeProgramme": false,
+      "grade": null,
+      "modules": [
+        {
+          "name": "Econometrics",
+          "grade": null
+        },
+        {
+          "name": "Intermediate Microeconomics",
+          "grade": null
+        },
+        {
+          "name": "Chinese Economic History",
+          "grade": null
+        }
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about",
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "education:augsburg-business-administration",
+      "type": "education",
+      "name": "B.Sc. Business Administration, University of Augsburg",
+      "institutionId": "institution:university-of-augsburg",
+      "programmeKind": "degree_not_completed_transfer",
+      "degree": "B.Sc.",
+      "programme": "Business Administration",
+      "department": null,
+      "focus": null,
+      "period": {
+        "start": "2023-10",
+        "end": "2024-09"
+      },
+      "isExchangeProgramme": false,
+      "grade": {
+        "value": 2,
+        "scale": "German, 1.0 (best) to 5.0 (fail)"
+      },
+      "modules": [
+        {
+          "name": "Mathematics I",
+          "grade": 1.3
+        },
+        {
+          "name": "Accounting I",
+          "grade": 1.3
+        },
+        {
+          "name": "Statistics I",
+          "grade": 1
+        }
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "institution:tum",
+      "type": "institution",
+      "name": "Technical University of Munich",
+      "shortName": "TUM",
+      "kind": "university",
+      "locationId": "place:munich",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "institution:tsinghua",
+      "type": "institution",
+      "name": "Tsinghua University",
+      "shortName": null,
+      "kind": "university",
+      "locationId": "place:beijing",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "institution:university-of-augsburg",
+      "type": "institution",
+      "name": "University of Augsburg",
+      "shortName": null,
+      "kind": "university",
+      "locationId": "place:augsburg",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "id": "language:german",
+      "type": "language",
+      "name": "German",
+      "level": "Native",
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:owner-statement-2026-12-10",
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "language:english",
+      "type": "language",
+      "name": "English",
+      "level": "C2",
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:owner-statement-2026-12-10",
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "language:french",
+      "type": "language",
+      "name": "French",
+      "level": "B1",
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:owner-statement-2026-12-10",
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "language:hungarian",
+      "type": "language",
+      "name": "Hungarian",
+      "level": "Conversational",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "language:mandarin-chinese",
+      "type": "language",
+      "name": "Mandarin Chinese",
+      "level": "Beginner",
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:owner-statement-2026-12-10",
+        "source:page-about"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project:tum-startup-investment-snapshot",
+      "name": "TUM-linked Startup Investment Snapshot",
+      "url": "https://johanneskask.com/work/tum-startup-investment-snapshot",
+      "epistemicStatus": "verified_public"
+    },
+    {
+      "id": "project:young-founders-fund",
+      "name": "Young Founders Fund × TUM Project Study",
+      "url": "https://johanneskask.com/work/young-founders-fund",
+      "epistemicStatus": "verified_public"
+    },
+    {
+      "id": "project:academy-consult",
+      "name": "Academy Consult München e.V.",
+      "url": "https://johanneskask.com/work/academy-consult",
+      "epistemicStatus": "verified_public"
+    },
+    {
+      "id": "project:prediction-market-research",
+      "name": "Prediction Market Research",
+      "url": "https://johanneskask.com/work/prediction-market-research",
+      "epistemicStatus": "verified_public"
+    },
+    {
+      "id": "project:process-intelligence",
+      "name": "Process Optimisation",
+      "url": "https://johanneskask.com/work/process-intelligence",
+      "epistemicStatus": "verified_public"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "capability:venture-research",
+      "type": "capability",
+      "name": "Startup Investment Research",
+      "description": "Quarterly research, structuring and publication of funding rounds for TUM-linked startups. Independent work, not an institutional publication.",
+      "demonstratedByIds": [
+        "project:tum-startup-investment-snapshot",
+        "role:snapshot-publisher"
+      ],
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot",
+        "evidence:snapshot-q1-2025",
+        "evidence:snapshot-q2-2025",
+        "evidence:snapshot-q3-2025",
+        "evidence:snapshot-q4-2025",
+        "evidence:snapshot-q1-2026",
+        "evidence:snapshot-q2-2026"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "id": "capability:founder-sourcing",
+      "type": "capability",
+      "name": "Venture Sourcing & Ecosystem Data Structuring",
+      "description": "Startup and investor database structuring and scouting infrastructure demonstrated in a team project study, not a professional investment role.",
+      "demonstratedByIds": [
+        "project:young-founders-fund",
+        "role:yff-project-study"
+      ],
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ]
+    },
+    {
+      "id": "capability:market-research",
+      "type": "capability",
+      "name": "Quantitative Financial & Market Structure Analysis",
+      "description": "A paper-only, read-only scanner comparing market discovery, contracts, resolution rules, order books and profitability after fees. It never places trades; no verified net-positive result so far.",
+      "demonstratedByIds": [
+        "project:prediction-market-research"
+      ],
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-prediction-market-research"
+      ]
+    },
+    {
+      "id": "capability:process-modelling",
+      "type": "capability",
+      "name": "Process Modelling & Business Consulting",
+      "description": "BPMN 2.0 current-process modelling, collaborative target-process design and evaluation of four software demos in a team of five for an anonymised client.",
+      "demonstratedByIds": [
+        "project:process-intelligence",
+        "role:jms-consultant"
+      ],
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-process-intelligence"
+      ]
+    },
+    {
+      "id": "capability:marketing",
+      "type": "capability",
+      "name": "Campus Recruiting & Marketing Leadership",
+      "description": "Campus recruiting, university marketing and social media team leadership at Academy Consult. One application record held for two semesters; no application count is published.",
+      "demonstratedByIds": [
+        "project:academy-consult",
+        "role:academy-university-marketing",
+        "role:academy-social-media"
+      ],
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-academy-consult"
+      ]
+    }
+  ],
+  "statedInterests": [
+    {
+      "id": "interest:venture-capital",
+      "type": "interest",
+      "name": "Venture Capital & Startup Investment",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:ai",
+      "type": "interest",
+      "name": "AI & Emerging Technologies",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:entrepreneurship",
+      "type": "interest",
+      "name": "Entrepreneurship & Startup Ecosystems",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:financial-markets",
+      "type": "interest",
+      "name": "Financial Markets & Analytical Research",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:technology-business",
+      "type": "interest",
+      "name": "Technology-Business Intersection",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:international",
+      "type": "interest",
+      "name": "International Academic & Professional Environments",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    }
+  ],
+  "institutionalNonEndorsement": [
+    {
+      "projectId": "project:tum-startup-investment-snapshot",
+      "note": "Independently initiated and published. No institutional endorsement by TUM."
+    },
+    {
+      "projectId": "project:prediction-market-research",
+      "note": "Independent research, not endorsed by TUM or Tsinghua University."
+    }
+  ],
+  "contact": "https://johanneskask.com/contact",
+  "endpoints": {
+    "profile.json": "https://johanneskask.com/profile.json",
+    "graph.json": "https://johanneskask.com/graph.json",
+    "projects.json": "https://johanneskask.com/projects.json",
+    "evidence.json": "https://johanneskask.com/evidence.json",
+    "capabilities.json": "https://johanneskask.com/capabilities.json",
+    "profile.md": "https://johanneskask.com/profile.md",
+    "feed.xml": "https://johanneskask.com/feed.xml",
+    "llms.txt": "https://johanneskask.com/llms.txt",
+    "llms-full.txt": "https://johanneskask.com/llms-full.txt",
+    "openapi.json": "https://johanneskask.com/openapi.json"
+  }
+}
