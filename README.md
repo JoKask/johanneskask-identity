@@ -4,7 +4,9 @@ Machine-readable, source-cited facts about Johannes Kask, mirrored from his port
 
 Johannes Kask is a Management and Technology student at the Technical University of Munich and a visiting student at Tsinghua University in Beijing. His home base is Munich.
 
-The website is the canonical source. This repository is a read-only mirror, updated automatically whenever the published data changes. Nothing is edited here by hand.
+The website is the canonical source. This repository is a read-only mirror, updated automatically whenever the website’s source data changes. Nothing is edited here by hand. The website must be published separately before its served files reflect those changes.
+
+This mirror does not run an MCP server or register one in the Official MCP Registry. The external server is not active yet.
 
 ## Files
 
