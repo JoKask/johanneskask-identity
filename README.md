@@ -6,7 +6,7 @@ Johannes Kask is a Management and Technology student at the Technical University
 
 The website is the canonical source. This repository is a read-only mirror, updated automatically whenever the website’s source data changes. Nothing is edited here by hand. The website must be published separately before its served files reflect those changes.
 
-This mirror does not run an MCP server or register one in the Official MCP Registry. The external server is not active yet.
+The `worker/` directory contains the separate read-only MCP and REST service. Publishing this repository does not itself deploy or register a server. The private source repository runs the deployment workflow; see `worker/README.md` for verification and domain prerequisites.
 
 ## Files
 
@@ -20,7 +20,7 @@ This mirror does not run an MCP server or register one in the Official MCP Regis
 | `graph.json` | All nodes and their relationships as one graph | <https://johanneskask.com/graph.json> |
 | `src/lib/identityMatcher.ts` | Reference source of the deterministic search and matching logic that works on this data | — |
 
-`identityMatcher.ts` is published for transparency. It imports type definitions and a validator that stay in the website's private code, so it does not compile on its own.
+`identityMatcher.ts` is published for transparency, with public type definitions and a prepared-data guard under `src/data/identity/`. The private source performs full canonical validation before preparing the Worker. Private deny-list terms and private application code are not included. The Worker uses a generated copy of the same matcher with only its import paths changed.
 
 ## How to read the data
 

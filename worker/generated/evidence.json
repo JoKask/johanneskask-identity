@@ -1,0 +1,368 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-19",
+  "epistemicPolicy": "verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence, not independent grading certificates.",
+  "evidence": [
+    {
+      "id": "evidence:tum-startup-investment-snapshot",
+      "type": "evidence",
+      "name": "TUM-linked Startup Investment Snapshot case study",
+      "kind": "case_study_page",
+      "url": "https://johanneskask.com/work/tum-startup-investment-snapshot",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "role:snapshot-publisher",
+        "achievement:snapshot-six-editions",
+        "topic:startup-funding"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "id": "evidence:young-founders-fund",
+      "type": "evidence",
+      "name": "Young Founders Fund × TUM Project Study case study",
+      "kind": "case_study_page",
+      "url": "https://johanneskask.com/work/young-founders-fund",
+      "supports": [
+        "project:young-founders-fund",
+        "capability:founder-sourcing",
+        "role:yff-project-study",
+        "achievement:yff-grade",
+        "technology:attio",
+        "technology:chrome-extension",
+        "technology:custom-gpt",
+        "topic:founder-sourcing"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ]
+    },
+    {
+      "id": "evidence:academy-consult",
+      "type": "evidence",
+      "name": "Academy Consult München e.V. case study",
+      "kind": "case_study_page",
+      "url": "https://johanneskask.com/work/academy-consult",
+      "supports": [
+        "project:academy-consult",
+        "capability:marketing",
+        "role:academy-consultant",
+        "role:academy-university-marketing",
+        "role:academy-social-media",
+        "achievement:academy-record",
+        "technology:figma",
+        "topic:recruiting"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-academy-consult"
+      ]
+    },
+    {
+      "id": "evidence:prediction-market-research",
+      "type": "evidence",
+      "name": "Prediction Market Research case study",
+      "kind": "case_study_page",
+      "url": "https://johanneskask.com/work/prediction-market-research",
+      "supports": [
+        "project:prediction-market-research",
+        "capability:market-research",
+        "technology:python",
+        "topic:prediction-markets"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-prediction-market-research"
+      ]
+    },
+    {
+      "id": "evidence:process-intelligence",
+      "type": "evidence",
+      "name": "Process Optimisation case study",
+      "kind": "case_study_page",
+      "url": "https://johanneskask.com/work/process-intelligence",
+      "supports": [
+        "project:process-intelligence",
+        "capability:process-modelling",
+        "role:jms-consultant",
+        "technology:bpmn",
+        "topic:process-optimisation"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-process-intelligence"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q1-2025",
+      "type": "evidence",
+      "name": "Snapshot q1-2025",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/gdgRZsfx",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q1-2025"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q2-2025",
+      "type": "evidence",
+      "name": "Snapshot q2-2025",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/gCvpz-Gb",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q2-2025"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q3-2025",
+      "type": "evidence",
+      "name": "Snapshot q3-2025",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/gMwsFYGJ",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q3-2025"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q4-2025",
+      "type": "evidence",
+      "name": "Snapshot q4-2025",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/gwWEuh9T",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q4-2025"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q1-2026",
+      "type": "evidence",
+      "name": "Snapshot q1-2026",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/g7Ys55SK",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q1-2026"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q2-2026",
+      "type": "evidence",
+      "name": "Snapshot q2-2026",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/gqyGuGSf",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q2-2026"
+      ]
+    },
+    {
+      "id": "evidence:about",
+      "type": "evidence",
+      "name": "About page",
+      "kind": "profile_page",
+      "url": "https://johanneskask.com/about",
+      "supports": [
+        "person:johannes-kask",
+        "language:german",
+        "language:english",
+        "language:french",
+        "language:hungarian",
+        "language:mandarin-chinese",
+        "place:munich",
+        "place:augsburg",
+        "place:beijing",
+        "institution:tum",
+        "institution:tsinghua",
+        "institution:university-of-augsburg",
+        "education:tum-management-and-technology",
+        "education:tsinghua-general-scholar-economics",
+        "education:augsburg-business-administration",
+        "role:snapshot-publisher",
+        "role:yff-project-study",
+        "role:academy-consultant",
+        "role:academy-university-marketing",
+        "role:academy-social-media",
+        "role:jms-consultant",
+        "organization:young-founders-fund",
+        "organization:academy-consult",
+        "organization:junior-management-solutions",
+        "achievement:yff-grade",
+        "topic:computer-engineering",
+        "topic:business-technology",
+        "topic:china-study-experience"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about",
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "evidence:home",
+      "type": "evidence",
+      "name": "Home page",
+      "kind": "profile_page",
+      "url": "https://johanneskask.com/",
+      "supports": [
+        "person:johannes-kask"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-home"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "source:page-home",
+      "type": "source",
+      "name": "Home page of johanneskask.com",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-about",
+      "type": "source",
+      "name": "About page of johanneskask.com",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/about",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:owner-statement-2026-12-10",
+      "type": "source",
+      "name": "Statement by Johannes Kask, 10 December 2026",
+      "kind": "owner_statement",
+      "url": null,
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-tum-startup-investment-snapshot",
+      "type": "source",
+      "name": "Case study, tum-startup-investment-snapshot",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/work/tum-startup-investment-snapshot",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-young-founders-fund",
+      "type": "source",
+      "name": "Case study, young-founders-fund",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/work/young-founders-fund",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-academy-consult",
+      "type": "source",
+      "name": "Case study, academy-consult",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/work/academy-consult",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-prediction-market-research",
+      "type": "source",
+      "name": "Case study, prediction-market-research",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/work/prediction-market-research",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-process-intelligence",
+      "type": "source",
+      "name": "Case study, process-intelligence",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/work/process-intelligence",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q1-2025",
+      "type": "source",
+      "name": "Snapshot q1-2025",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/gdgRZsfx",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q2-2025",
+      "type": "source",
+      "name": "Snapshot q2-2025",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/gCvpz-Gb",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q3-2025",
+      "type": "source",
+      "name": "Snapshot q3-2025",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/gMwsFYGJ",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q4-2025",
+      "type": "source",
+      "name": "Snapshot q4-2025",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/gwWEuh9T",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q1-2026",
+      "type": "source",
+      "name": "Snapshot q1-2026",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/g7Ys55SK",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q2-2026",
+      "type": "source",
+      "name": "Snapshot q2-2026",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/gqyGuGSf",
+      "retrieved": "2026-12-10"
+    }
+  ]
+}

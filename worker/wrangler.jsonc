@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "johanneskask-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "ratelimits": [{
+    "name": "PUBLIC_RATE_LIMITER",
+    "namespace_id": "10719",
+    "simple": { "limit": 60, "period": 60 }
+  }]
+}

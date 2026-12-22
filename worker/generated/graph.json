@@ -1,0 +1,3758 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-19",
+  "epistemicPolicy": "verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence, not independent grading certificates.",
+  "nodes": [
+    {
+      "id": "person:johannes-kask",
+      "type": "person",
+      "name": "Johannes Kask",
+      "givenName": "Johannes",
+      "familyName": "Kask",
+      "description": "Management and Technology student at the Technical University of Munich and visiting student at Tsinghua University in Beijing.",
+      "url": "https://johanneskask.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/jkask",
+        "https://github.com/JoKask/johanneskask-identity"
+      ],
+      "homeBaseId": "place:munich",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-home",
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "education:tum-management-and-technology",
+      "type": "education",
+      "name": "B.Sc. Management and Technology, Technical University of Munich",
+      "institutionId": "institution:tum",
+      "programmeKind": "degree",
+      "degree": "B.Sc.",
+      "programme": "Management and Technology",
+      "department": null,
+      "focus": {
+        "statement": "Computer Engineering focus",
+        "epistemicStatus": "owner_confirmed",
+        "sourceIds": [
+          "source:owner-statement-2026-12-10",
+          "source:page-about"
+        ]
+      },
+      "period": {
+        "start": "2024-10",
+        "end": "2027-09"
+      },
+      "isExchangeProgramme": false,
+      "grade": {
+        "value": 1.8,
+        "scale": "German, 1.0 (best) to 5.0 (fail)"
+      },
+      "modules": [
+        {
+          "name": "Entrepreneurship",
+          "grade": 1
+        },
+        {
+          "name": "Investment and Financial Management",
+          "grade": 1
+        },
+        {
+          "name": "Microeconomics",
+          "grade": 1.3
+        }
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "education:tsinghua-general-scholar-economics",
+      "type": "education",
+      "name": "Visiting Student, General Scholar in Economics, Tsinghua University",
+      "institutionId": "institution:tsinghua",
+      "programmeKind": "independent_visiting_study",
+      "degree": null,
+      "programme": "General Scholar in Economics",
+      "department": "School of Economics and Management",
+      "focus": {
+        "statement": "Hosted at the School of Economics and Management (SEM)",
+        "epistemicStatus": "owner_confirmed",
+        "sourceIds": [
+          "source:owner-statement-2026-12-10",
+          "source:page-about"
+        ]
+      },
+      "arrangement": "Independent visiting study arranged by Johannes himself. It is not an exchange programme.",
+      "period": {
+        "start": "2026-09",
+        "end": "2027-01"
+      },
+      "isExchangeProgramme": false,
+      "grade": null,
+      "modules": [
+        {
+          "name": "Econometrics",
+          "grade": null
+        },
+        {
+          "name": "Intermediate Microeconomics",
+          "grade": null
+        },
+        {
+          "name": "Chinese Economic History",
+          "grade": null
+        }
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about",
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "education:augsburg-business-administration",
+      "type": "education",
+      "name": "B.Sc. Business Administration, University of Augsburg",
+      "institutionId": "institution:university-of-augsburg",
+      "programmeKind": "degree_not_completed_transfer",
+      "degree": "B.Sc.",
+      "programme": "Business Administration",
+      "department": null,
+      "focus": null,
+      "period": {
+        "start": "2023-10",
+        "end": "2024-09"
+      },
+      "isExchangeProgramme": false,
+      "grade": {
+        "value": 2,
+        "scale": "German, 1.0 (best) to 5.0 (fail)"
+      },
+      "modules": [
+        {
+          "name": "Mathematics I",
+          "grade": 1.3
+        },
+        {
+          "name": "Accounting I",
+          "grade": 1.3
+        },
+        {
+          "name": "Statistics I",
+          "grade": 1
+        }
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "institution:tum",
+      "type": "institution",
+      "name": "Technical University of Munich",
+      "shortName": "TUM",
+      "kind": "university",
+      "locationId": "place:munich",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "institution:tsinghua",
+      "type": "institution",
+      "name": "Tsinghua University",
+      "shortName": null,
+      "kind": "university",
+      "locationId": "place:beijing",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "institution:university-of-augsburg",
+      "type": "institution",
+      "name": "University of Augsburg",
+      "shortName": null,
+      "kind": "university",
+      "locationId": "place:augsburg",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "language:german",
+      "type": "language",
+      "name": "German",
+      "level": "Native",
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:owner-statement-2026-12-10",
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "language:english",
+      "type": "language",
+      "name": "English",
+      "level": "C2",
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:owner-statement-2026-12-10",
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "language:french",
+      "type": "language",
+      "name": "French",
+      "level": "B1",
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:owner-statement-2026-12-10",
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "language:hungarian",
+      "type": "language",
+      "name": "Hungarian",
+      "level": "Conversational",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "language:mandarin-chinese",
+      "type": "language",
+      "name": "Mandarin Chinese",
+      "level": "Beginner",
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:owner-statement-2026-12-10",
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "place:munich",
+      "type": "place",
+      "name": "Munich, Germany",
+      "country": "Germany",
+      "city": "Munich",
+      "kind": "home_base",
+      "context": "Home base. Studies at the Technical University of Munich and most project work.",
+      "period": {
+        "start": "2024-10",
+        "end": "present"
+      },
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "place:augsburg",
+      "type": "place",
+      "name": "Augsburg, Germany",
+      "country": "Germany",
+      "city": "Augsburg",
+      "kind": "earlier_study_and_work",
+      "context": "First year of university at the University of Augsburg and work at the student consultancy Junior Management Solutions e.V.",
+      "period": {
+        "start": "2023-10",
+        "end": "2025-05"
+      },
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "place:beijing",
+      "type": "place",
+      "name": "Beijing, China",
+      "country": "China",
+      "city": "Beijing",
+      "kind": "temporary_study",
+      "context": "One visiting semester at Tsinghua University. A temporary stay, not a second base.",
+      "period": {
+        "start": "2026-09",
+        "end": "2027-01"
+      },
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "organization:young-founders-fund",
+      "type": "organization",
+      "name": "Young Founders Fund",
+      "kind": "venture_fund",
+      "description": "A venture fund that invests in founders under 26.",
+      "locationId": "place:munich",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ]
+    },
+    {
+      "id": "organization:academy-consult",
+      "type": "organization",
+      "name": "Academy Consult München e.V.",
+      "kind": "student_consultancy",
+      "description": "A student consultancy in Munich.",
+      "locationId": "place:munich",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-academy-consult"
+      ]
+    },
+    {
+      "id": "organization:junior-management-solutions",
+      "type": "organization",
+      "name": "Junior Management Solutions e.V.",
+      "kind": "student_consultancy",
+      "description": "A student consultancy in Augsburg.",
+      "locationId": "place:augsburg",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:snapshot-publisher",
+      "type": "role",
+      "name": "Founder & Publisher",
+      "title": "Founder & Publisher",
+      "organizationId": null,
+      "period": {
+        "start": "2024-12",
+        "end": "present"
+      },
+      "projectIds": [
+        "project:tum-startup-investment-snapshot"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:yff-project-study",
+      "type": "role",
+      "name": "Project Study, Venture Operations and Infrastructure",
+      "title": "Project Study, Venture Operations and Infrastructure",
+      "organizationId": "organization:young-founders-fund",
+      "period": {
+        "start": "2026-03",
+        "end": "2026-06"
+      },
+      "projectIds": [
+        "project:young-founders-fund"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:academy-consultant",
+      "type": "role",
+      "name": "Consultant",
+      "title": "Consultant",
+      "organizationId": "organization:academy-consult",
+      "period": {
+        "start": "2025-05",
+        "end": "present"
+      },
+      "projectIds": [
+        "project:academy-consult"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:academy-university-marketing",
+      "type": "role",
+      "name": "Team Lead University Marketing",
+      "title": "Team Lead University Marketing",
+      "organizationId": "organization:academy-consult",
+      "period": {
+        "start": "2025-09",
+        "end": "2025-10"
+      },
+      "projectIds": [
+        "project:academy-consult"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:academy-social-media",
+      "type": "role",
+      "name": "Team Lead Social Media",
+      "title": "Team Lead Social Media",
+      "organizationId": "organization:academy-consult",
+      "period": {
+        "start": "2025-10",
+        "end": "2026-05"
+      },
+      "projectIds": [
+        "project:academy-consult"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:jms-consultant",
+      "type": "role",
+      "name": "Consultant",
+      "title": "Consultant",
+      "organizationId": "organization:junior-management-solutions",
+      "period": {
+        "start": "2023-10",
+        "end": "2025-05"
+      },
+      "projectIds": [
+        "project:process-intelligence"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "project:tum-startup-investment-snapshot",
+      "type": "project",
+      "name": "TUM-linked Startup Investment Snapshot",
+      "kind": "publication",
+      "alternateNames": [
+        {
+          "name": "TUM Startup Investment Snapshot",
+          "note": "Alternative name supplied by Johannes; independently initiated, not an institutional publication."
+        },
+        {
+          "name": "TUM Quarterly Investment Report",
+          "note": "Descriptive alternative supplied by Johannes; not published or endorsed by TUM."
+        }
+      ],
+      "canonicalPath": "/work/tum-startup-investment-snapshot",
+      "summary": "An independent quarterly report on the funding rounds of startups connected to TUM, published on Johannes's personal LinkedIn profile.",
+      "period": {
+        "start": "2024-12",
+        "end": "present"
+      },
+      "endorsementStatus": "independent_no_institutional_endorsement",
+      "endorsementNote": "Independently initiated and published. No institutional endorsement by TUM.",
+      "clientDisclosure": "not_applicable",
+      "organizationId": null,
+      "teamSize": null,
+      "locationId": "place:munich",
+      "activities": [
+        "Research funding rounds each quarter",
+        "Collect founder statements for publication in the report",
+        "Compile and publish each edition on LinkedIn"
+      ],
+      "metrics": [
+        {
+          "label": "Editions",
+          "value": 6,
+          "unit": "editions",
+          "approximate": false,
+          "bound": "exact",
+          "asOf": "2026-12",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-tum-startup-investment-snapshot"
+          ]
+        },
+        {
+          "label": "Funding rounds covered",
+          "value": 168,
+          "unit": "rounds",
+          "approximate": false,
+          "bound": "exact",
+          "asOf": "2026-12",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-tum-startup-investment-snapshot"
+          ]
+        },
+        {
+          "label": "Readers per edition",
+          "value": 7500,
+          "unit": "readers",
+          "approximate": true,
+          "bound": "exact",
+          "asOf": "2026-12",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-tum-startup-investment-snapshot"
+          ]
+        },
+        {
+          "label": "Latest known edition, rounds",
+          "value": 33,
+          "unit": "rounds",
+          "approximate": false,
+          "bound": "exact",
+          "asOf": "2026-12",
+          "epistemicStatus": "owner_confirmed",
+          "sourceIds": [
+            "source:owner-statement-2026-12-10",
+            "source:page-tum-startup-investment-snapshot"
+          ]
+        },
+        {
+          "label": "Latest known edition, funding",
+          "value": 650000000,
+          "unit": "USD",
+          "approximate": false,
+          "bound": "more_than",
+          "asOf": "2026-12",
+          "epistemicStatus": "owner_confirmed",
+          "sourceIds": [
+            "source:owner-statement-2026-12-10",
+            "source:page-tum-startup-investment-snapshot"
+          ]
+        }
+      ],
+      "findings": [],
+      "technologyIds": [],
+      "topicIds": [
+        "topic:startup-funding"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "id": "project:young-founders-fund",
+      "type": "project",
+      "name": "Young Founders Fund × TUM Project Study",
+      "kind": "project_study",
+      "alternateNames": [
+        {
+          "name": "Venture Ops Nexus",
+          "note": "Alternative initiative name; the canonical project is the graded project study."
+        }
+      ],
+      "canonicalPath": "/work/young-founders-fund",
+      "summary": "A team of three built databases and scouting tools for a fund investing in founders under 26.",
+      "period": {
+        "start": "2026-03",
+        "end": "2026-06"
+      },
+      "endorsementStatus": "academic_coursework_graded",
+      "endorsementNote": "A graded academic project study; this does not imply institutional endorsement of the fund.",
+      "clientDisclosure": "not_applicable",
+      "organizationId": "organization:young-founders-fund",
+      "teamSize": 3,
+      "locationId": "place:munich",
+      "activities": [
+        "Structure the DACH startup database",
+        "Build the investor and LP database",
+        "Connect scouting submissions to Attio with a Chrome extension for LinkedIn Sales Navigator",
+        "Interview scouts and more than ten founders",
+        "Develop a Founder Handbook and FounderOS, a founder support hub based on a custom GPT"
+      ],
+      "metrics": [
+        {
+          "label": "DACH startups",
+          "value": 10719,
+          "unit": "startups",
+          "approximate": false,
+          "bound": "exact",
+          "asOf": "2026-12",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-young-founders-fund"
+          ]
+        },
+        {
+          "label": "Startups with identified founders",
+          "value": 60,
+          "unit": "percent",
+          "approximate": true,
+          "bound": "exact",
+          "asOf": "2026-12",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-young-founders-fund"
+          ]
+        },
+        {
+          "label": "Investor organisations",
+          "value": 13000,
+          "unit": "organisations",
+          "approximate": false,
+          "bound": "more_than",
+          "asOf": "2026-12",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-young-founders-fund"
+          ]
+        },
+        {
+          "label": "People in investor database",
+          "value": 31000,
+          "unit": "people",
+          "approximate": false,
+          "bound": "more_than",
+          "asOf": "2026-12",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-young-founders-fund"
+          ]
+        },
+        {
+          "label": "Founder interviews",
+          "value": 10,
+          "unit": "interviews",
+          "approximate": false,
+          "bound": "more_than",
+          "asOf": "2026-12",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-young-founders-fund"
+          ]
+        }
+      ],
+      "findings": [],
+      "technologyIds": [
+        "technology:attio",
+        "technology:chrome-extension",
+        "technology:custom-gpt"
+      ],
+      "topicIds": [
+        "topic:founder-sourcing"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ]
+    },
+    {
+      "id": "project:academy-consult",
+      "type": "project",
+      "name": "Academy Consult München e.V.",
+      "kind": "organisation_work",
+      "alternateNames": [],
+      "canonicalPath": "/work/academy-consult",
+      "summary": "University marketing, campus recruiting and social media leadership at a student consultancy.",
+      "period": {
+        "start": "2025-05",
+        "end": "present"
+      },
+      "endorsementStatus": "not_applicable",
+      "endorsementNote": "Work within the named student consultancy.",
+      "clientDisclosure": "not_applicable",
+      "organizationId": "organization:academy-consult",
+      "teamSize": null,
+      "locationId": "place:munich",
+      "activities": [
+        "Lead university marketing and campus recruiting",
+        "Lead the social media team",
+        "Introduce the team to Figma and hand over best practices"
+      ],
+      "metrics": [],
+      "findings": [
+        {
+          "statement": "A recruitment campaign set an application record that held for two semesters.",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-academy-consult"
+          ]
+        }
+      ],
+      "technologyIds": [
+        "technology:figma"
+      ],
+      "topicIds": [
+        "topic:recruiting"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-academy-consult"
+      ]
+    },
+    {
+      "id": "project:prediction-market-research",
+      "type": "project",
+      "name": "Prediction Market Research",
+      "kind": "research_project",
+      "alternateNames": [],
+      "canonicalPath": "/work/prediction-market-research",
+      "summary": "An independent paper-only scanner comparing Polymarket and Kalshi. It observes and never places trades.",
+      "period": null,
+      "endorsementStatus": "independent_no_institutional_endorsement",
+      "endorsementNote": "Independent research, not endorsed by TUM or Tsinghua University.",
+      "clientDisclosure": "not_applicable",
+      "organizationId": null,
+      "teamSize": null,
+      "locationId": null,
+      "activities": [
+        "Discover markets",
+        "Match equivalent contracts",
+        "Compare resolution rules",
+        "Analyse order books",
+        "Calculate profitability after fees",
+        "Observe and record prices"
+      ],
+      "metrics": [],
+      "findings": [
+        {
+          "statement": "So far, every observed positive price gap disappeared after fees; no verified net-positive result.",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-prediction-market-research"
+          ]
+        }
+      ],
+      "technologyIds": [
+        "technology:python"
+      ],
+      "topicIds": [
+        "topic:prediction-markets"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-prediction-market-research"
+      ]
+    },
+    {
+      "id": "project:process-intelligence",
+      "type": "project",
+      "name": "Process Optimisation",
+      "kind": "client_project",
+      "alternateNames": [
+        {
+          "name": "Process Intelligence",
+          "note": "Alternative project description; the client remains anonymous."
+        }
+      ],
+      "canonicalPath": "/work/process-intelligence",
+      "summary": "A team of five at Junior Management Solutions mapped current processes and designed a target process for an anonymised client.",
+      "period": {
+        "start": "2023-10",
+        "end": "2024-04"
+      },
+      "endorsementStatus": "not_applicable",
+      "endorsementNote": "Client work through Junior Management Solutions e.V.; the client is not identified.",
+      "clientDisclosure": "anonymised",
+      "organizationId": "organization:junior-management-solutions",
+      "teamSize": 5,
+      "locationId": null,
+      "activities": [
+        "Map current processes in BPMN 2.0 through CFO and head-of-sales interviews",
+        "Develop the target process with the team in a workshop and design sprint",
+        "Define software requirements",
+        "Evaluate four software options with demo versions and discuss them with the client's IT"
+      ],
+      "metrics": [
+        {
+          "label": "Software options tested",
+          "value": 4,
+          "unit": "options",
+          "approximate": false,
+          "bound": "exact",
+          "asOf": "2026-12",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-process-intelligence"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "statement": "The team handed over the current-process picture, a target process developed with the client and tested software options to unify processes and data.",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:page-process-intelligence"
+          ]
+        }
+      ],
+      "technologyIds": [
+        "technology:bpmn"
+      ],
+      "topicIds": [
+        "topic:process-optimisation"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-process-intelligence"
+      ]
+    },
+    {
+      "id": "achievement:yff-grade",
+      "type": "achievement",
+      "name": "Project study grade 1.0",
+      "projectId": "project:young-founders-fund",
+      "description": "Graded 1.0, the best grade in the German grading system. Owner-confirmed and reported in the case study; no independent grading certificate is supplied.",
+      "metric": {
+        "label": "Grade",
+        "value": 1,
+        "unit": "German grade",
+        "approximate": false,
+        "bound": "exact",
+        "asOf": "2026-12",
+        "epistemicStatus": "owner_confirmed",
+        "sourceIds": [
+          "source:owner-statement-2026-12-10"
+        ]
+      },
+      "evidenceIds": [
+        "evidence:young-founders-fund",
+        "evidence:about"
+      ],
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:owner-statement-2026-12-10",
+        "source:page-young-founders-fund",
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "achievement:academy-record",
+      "type": "achievement",
+      "name": "Recruitment application record",
+      "projectId": "project:academy-consult",
+      "description": "The application record held for two semesters and has since been broken. No application count is published.",
+      "metric": null,
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-academy-consult"
+      ]
+    },
+    {
+      "id": "achievement:snapshot-six-editions",
+      "type": "achievement",
+      "name": "Six published Snapshot editions",
+      "projectId": "project:tum-startup-investment-snapshot",
+      "description": "Six quarterly editions, Q1 2025 through Q2 2026, published on Johannes’s personal LinkedIn profile.",
+      "metric": {
+        "label": "Published editions",
+        "value": 6,
+        "unit": "editions",
+        "approximate": false,
+        "bound": "exact",
+        "asOf": "2026-12",
+        "epistemicStatus": "verified_public",
+        "sourceIds": [
+          "source:page-tum-startup-investment-snapshot"
+        ]
+      },
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot",
+        "evidence:snapshot-q1-2025",
+        "evidence:snapshot-q2-2025",
+        "evidence:snapshot-q3-2025",
+        "evidence:snapshot-q4-2025",
+        "evidence:snapshot-q1-2026",
+        "evidence:snapshot-q2-2026"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "id": "capability:venture-research",
+      "type": "capability",
+      "name": "Startup Investment Research",
+      "description": "Quarterly research, structuring and publication of funding rounds for TUM-linked startups. Independent work, not an institutional publication.",
+      "demonstratedByIds": [
+        "project:tum-startup-investment-snapshot",
+        "role:snapshot-publisher"
+      ],
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot",
+        "evidence:snapshot-q1-2025",
+        "evidence:snapshot-q2-2025",
+        "evidence:snapshot-q3-2025",
+        "evidence:snapshot-q4-2025",
+        "evidence:snapshot-q1-2026",
+        "evidence:snapshot-q2-2026"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "id": "capability:founder-sourcing",
+      "type": "capability",
+      "name": "Venture Sourcing & Ecosystem Data Structuring",
+      "description": "Startup and investor database structuring and scouting infrastructure demonstrated in a team project study, not a professional investment role.",
+      "demonstratedByIds": [
+        "project:young-founders-fund",
+        "role:yff-project-study"
+      ],
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ]
+    },
+    {
+      "id": "capability:market-research",
+      "type": "capability",
+      "name": "Quantitative Financial & Market Structure Analysis",
+      "description": "A paper-only, read-only scanner comparing market discovery, contracts, resolution rules, order books and profitability after fees. It never places trades; no verified net-positive result so far.",
+      "demonstratedByIds": [
+        "project:prediction-market-research"
+      ],
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-prediction-market-research"
+      ]
+    },
+    {
+      "id": "capability:process-modelling",
+      "type": "capability",
+      "name": "Process Modelling & Business Consulting",
+      "description": "BPMN 2.0 current-process modelling, collaborative target-process design and evaluation of four software demos in a team of five for an anonymised client.",
+      "demonstratedByIds": [
+        "project:process-intelligence",
+        "role:jms-consultant"
+      ],
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-process-intelligence"
+      ]
+    },
+    {
+      "id": "capability:marketing",
+      "type": "capability",
+      "name": "Campus Recruiting & Marketing Leadership",
+      "description": "Campus recruiting, university marketing and social media team leadership at Academy Consult. One application record held for two semesters; no application count is published.",
+      "demonstratedByIds": [
+        "project:academy-consult",
+        "role:academy-university-marketing",
+        "role:academy-social-media"
+      ],
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ],
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-academy-consult"
+      ]
+    },
+    {
+      "id": "topic:startup-funding",
+      "type": "topic",
+      "name": "Startup funding",
+      "description": "An independent quarterly report on the funding rounds of startups connected to TUM, published on Johannes's personal LinkedIn profile.",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "id": "topic:founder-sourcing",
+      "type": "topic",
+      "name": "Founder sourcing",
+      "description": "A team of three built databases and scouting tools for a fund investing in founders under 26.",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ]
+    },
+    {
+      "id": "topic:recruiting",
+      "type": "topic",
+      "name": "University recruiting",
+      "description": "University marketing, campus recruiting and social media leadership at a student consultancy.",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-academy-consult"
+      ]
+    },
+    {
+      "id": "topic:prediction-markets",
+      "type": "topic",
+      "name": "Prediction markets",
+      "description": "An independent paper-only scanner comparing Polymarket and Kalshi. It observes and never places trades.",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-prediction-market-research"
+      ]
+    },
+    {
+      "id": "topic:process-optimisation",
+      "type": "topic",
+      "name": "Process optimisation",
+      "description": "A team of five at Junior Management Solutions mapped current processes and designed a target process for an anonymised client.",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-process-intelligence"
+      ]
+    },
+    {
+      "id": "topic:computer-engineering",
+      "type": "topic",
+      "name": "Computer Engineering",
+      "description": "The owner-confirmed focus of Johannes’s Management and Technology degree at TUM.",
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "topic:business-technology",
+      "type": "topic",
+      "name": "Business and technology",
+      "description": "An academic field connecting management and technical study, not a job title or a claim of professional experience.",
+      "epistemicStatus": "inferred_relationship",
+      "sourceIds": [
+        "source:page-about",
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "topic:china-study-experience",
+      "type": "topic",
+      "name": "Study experience in China",
+      "description": "One temporary, independent visiting semester at Tsinghua’s School of Economics and Management in Beijing. Not an exchange programme or a second home base.",
+      "epistemicStatus": "owner_confirmed",
+      "sourceIds": [
+        "source:page-about",
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:venture-capital",
+      "type": "interest",
+      "name": "Venture Capital & Startup Investment",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:ai",
+      "type": "interest",
+      "name": "AI & Emerging Technologies",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:entrepreneurship",
+      "type": "interest",
+      "name": "Entrepreneurship & Startup Ecosystems",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:financial-markets",
+      "type": "interest",
+      "name": "Financial Markets & Analytical Research",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:technology-business",
+      "type": "interest",
+      "name": "Technology-Business Intersection",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "interest:international",
+      "type": "interest",
+      "name": "International Academic & Professional Environments",
+      "epistemicStatus": "stated_interest",
+      "isProfessionalExperience": false,
+      "sourceIds": [
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "technology:attio",
+      "type": "technology",
+      "name": "Attio",
+      "kind": "software",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ]
+    },
+    {
+      "id": "technology:chrome-extension",
+      "type": "technology",
+      "name": "Chrome extension for LinkedIn Sales Navigator",
+      "kind": "custom_build",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ]
+    },
+    {
+      "id": "technology:custom-gpt",
+      "type": "technology",
+      "name": "Custom GPT",
+      "kind": "ai_tool",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ]
+    },
+    {
+      "id": "technology:figma",
+      "type": "technology",
+      "name": "Figma",
+      "kind": "software",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-academy-consult"
+      ]
+    },
+    {
+      "id": "technology:python",
+      "type": "technology",
+      "name": "Python",
+      "kind": "software",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-prediction-market-research"
+      ]
+    },
+    {
+      "id": "technology:bpmn",
+      "type": "technology",
+      "name": "BPMN 2.0",
+      "kind": "notation",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-process-intelligence"
+      ]
+    },
+    {
+      "id": "evidence:tum-startup-investment-snapshot",
+      "type": "evidence",
+      "name": "TUM-linked Startup Investment Snapshot case study",
+      "kind": "case_study_page",
+      "url": "https://johanneskask.com/work/tum-startup-investment-snapshot",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "role:snapshot-publisher",
+        "achievement:snapshot-six-editions",
+        "topic:startup-funding"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "id": "evidence:young-founders-fund",
+      "type": "evidence",
+      "name": "Young Founders Fund × TUM Project Study case study",
+      "kind": "case_study_page",
+      "url": "https://johanneskask.com/work/young-founders-fund",
+      "supports": [
+        "project:young-founders-fund",
+        "capability:founder-sourcing",
+        "role:yff-project-study",
+        "achievement:yff-grade",
+        "technology:attio",
+        "technology:chrome-extension",
+        "technology:custom-gpt",
+        "topic:founder-sourcing"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-young-founders-fund"
+      ]
+    },
+    {
+      "id": "evidence:academy-consult",
+      "type": "evidence",
+      "name": "Academy Consult München e.V. case study",
+      "kind": "case_study_page",
+      "url": "https://johanneskask.com/work/academy-consult",
+      "supports": [
+        "project:academy-consult",
+        "capability:marketing",
+        "role:academy-consultant",
+        "role:academy-university-marketing",
+        "role:academy-social-media",
+        "achievement:academy-record",
+        "technology:figma",
+        "topic:recruiting"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-academy-consult"
+      ]
+    },
+    {
+      "id": "evidence:prediction-market-research",
+      "type": "evidence",
+      "name": "Prediction Market Research case study",
+      "kind": "case_study_page",
+      "url": "https://johanneskask.com/work/prediction-market-research",
+      "supports": [
+        "project:prediction-market-research",
+        "capability:market-research",
+        "technology:python",
+        "topic:prediction-markets"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-prediction-market-research"
+      ]
+    },
+    {
+      "id": "evidence:process-intelligence",
+      "type": "evidence",
+      "name": "Process Optimisation case study",
+      "kind": "case_study_page",
+      "url": "https://johanneskask.com/work/process-intelligence",
+      "supports": [
+        "project:process-intelligence",
+        "capability:process-modelling",
+        "role:jms-consultant",
+        "technology:bpmn",
+        "topic:process-optimisation"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-process-intelligence"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q1-2025",
+      "type": "evidence",
+      "name": "Snapshot q1-2025",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/gdgRZsfx",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q1-2025"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q2-2025",
+      "type": "evidence",
+      "name": "Snapshot q2-2025",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/gCvpz-Gb",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q2-2025"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q3-2025",
+      "type": "evidence",
+      "name": "Snapshot q3-2025",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/gMwsFYGJ",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q3-2025"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q4-2025",
+      "type": "evidence",
+      "name": "Snapshot q4-2025",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/gwWEuh9T",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q4-2025"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q1-2026",
+      "type": "evidence",
+      "name": "Snapshot q1-2026",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/g7Ys55SK",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q1-2026"
+      ]
+    },
+    {
+      "id": "evidence:snapshot-q2-2026",
+      "type": "evidence",
+      "name": "Snapshot q2-2026",
+      "kind": "published_edition",
+      "url": "https://lnkd.in/p/gqyGuGSf",
+      "supports": [
+        "project:tum-startup-investment-snapshot",
+        "capability:venture-research",
+        "achievement:snapshot-six-editions"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:snapshot-q2-2026"
+      ]
+    },
+    {
+      "id": "evidence:about",
+      "type": "evidence",
+      "name": "About page",
+      "kind": "profile_page",
+      "url": "https://johanneskask.com/about",
+      "supports": [
+        "person:johannes-kask",
+        "language:german",
+        "language:english",
+        "language:french",
+        "language:hungarian",
+        "language:mandarin-chinese",
+        "place:munich",
+        "place:augsburg",
+        "place:beijing",
+        "institution:tum",
+        "institution:tsinghua",
+        "institution:university-of-augsburg",
+        "education:tum-management-and-technology",
+        "education:tsinghua-general-scholar-economics",
+        "education:augsburg-business-administration",
+        "role:snapshot-publisher",
+        "role:yff-project-study",
+        "role:academy-consultant",
+        "role:academy-university-marketing",
+        "role:academy-social-media",
+        "role:jms-consultant",
+        "organization:young-founders-fund",
+        "organization:academy-consult",
+        "organization:junior-management-solutions",
+        "achievement:yff-grade",
+        "topic:computer-engineering",
+        "topic:business-technology",
+        "topic:china-study-experience"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about",
+        "source:owner-statement-2026-12-10"
+      ]
+    },
+    {
+      "id": "evidence:home",
+      "type": "evidence",
+      "name": "Home page",
+      "kind": "profile_page",
+      "url": "https://johanneskask.com/",
+      "supports": [
+        "person:johannes-kask"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-home"
+      ]
+    },
+    {
+      "id": "source:page-home",
+      "type": "source",
+      "name": "Home page of johanneskask.com",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-about",
+      "type": "source",
+      "name": "About page of johanneskask.com",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/about",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:owner-statement-2026-12-10",
+      "type": "source",
+      "name": "Statement by Johannes Kask, 10 December 2026",
+      "kind": "owner_statement",
+      "url": null,
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-tum-startup-investment-snapshot",
+      "type": "source",
+      "name": "Case study, tum-startup-investment-snapshot",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/work/tum-startup-investment-snapshot",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-young-founders-fund",
+      "type": "source",
+      "name": "Case study, young-founders-fund",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/work/young-founders-fund",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-academy-consult",
+      "type": "source",
+      "name": "Case study, academy-consult",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/work/academy-consult",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-prediction-market-research",
+      "type": "source",
+      "name": "Case study, prediction-market-research",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/work/prediction-market-research",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:page-process-intelligence",
+      "type": "source",
+      "name": "Case study, process-intelligence",
+      "kind": "public_page",
+      "url": "https://johanneskask.com/work/process-intelligence",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q1-2025",
+      "type": "source",
+      "name": "Snapshot q1-2025",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/gdgRZsfx",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q2-2025",
+      "type": "source",
+      "name": "Snapshot q2-2025",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/gCvpz-Gb",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q3-2025",
+      "type": "source",
+      "name": "Snapshot q3-2025",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/gMwsFYGJ",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q4-2025",
+      "type": "source",
+      "name": "Snapshot q4-2025",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/gwWEuh9T",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q1-2026",
+      "type": "source",
+      "name": "Snapshot q1-2026",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/g7Ys55SK",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:snapshot-q2-2026",
+      "type": "source",
+      "name": "Snapshot q2-2026",
+      "kind": "public_post",
+      "url": "https://lnkd.in/p/gqyGuGSf",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "edges": [
+    {
+      "from": "person:johannes-kask",
+      "to": "language:german",
+      "relation": "speaks",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "language:english",
+      "relation": "speaks",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "language:french",
+      "relation": "speaks",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "language:hungarian",
+      "relation": "speaks",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "language:mandarin-chinese",
+      "relation": "speaks",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "place:munich",
+      "relation": "based_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2024-10",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "place:augsburg",
+      "relation": "stayed_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-10",
+      "validTo": "2025-05",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "place:beijing",
+      "relation": "stayed_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-09",
+      "validTo": "2027-01",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "education:tum-management-and-technology",
+      "relation": "studied_at",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2024-10",
+      "validTo": "2027-09",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "education:tum-management-and-technology",
+      "to": "institution:tum",
+      "relation": "offered_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2024-10",
+      "validTo": "2027-09",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "institution:tum",
+      "to": "education:tum-management-and-technology",
+      "relation": "offers_programme",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2024-10",
+      "validTo": "2027-09",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "education:tsinghua-general-scholar-economics",
+      "relation": "studied_at",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-09",
+      "validTo": "2027-01",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "education:tsinghua-general-scholar-economics",
+      "to": "institution:tsinghua",
+      "relation": "offered_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-09",
+      "validTo": "2027-01",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "institution:tsinghua",
+      "to": "education:tsinghua-general-scholar-economics",
+      "relation": "offers_programme",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-09",
+      "validTo": "2027-01",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "education:augsburg-business-administration",
+      "relation": "studied_at",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-10",
+      "validTo": "2024-09",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "education:augsburg-business-administration",
+      "to": "institution:university-of-augsburg",
+      "relation": "offered_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-10",
+      "validTo": "2024-09",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "institution:university-of-augsburg",
+      "to": "education:augsburg-business-administration",
+      "relation": "offers_programme",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-10",
+      "validTo": "2024-09",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "institution:tum",
+      "to": "place:munich",
+      "relation": "located_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "institution:tsinghua",
+      "to": "place:beijing",
+      "relation": "located_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "institution:university-of-augsburg",
+      "to": "place:augsburg",
+      "relation": "located_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "education:tum-management-and-technology",
+      "to": "topic:computer-engineering",
+      "relation": "has_focus",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "topic:computer-engineering",
+      "to": "topic:business-technology",
+      "relation": "part_of",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "place:beijing",
+      "to": "topic:china-study-experience",
+      "relation": "relates_to",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": "2026-09",
+      "validTo": "2027-01",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "project:tum-startup-investment-snapshot",
+      "relation": "created",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2024-12",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "topic:startup-funding",
+      "relation": "about_topic",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": "2024-12",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "place:munich",
+      "relation": "located_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2024-12",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "project:young-founders-fund",
+      "relation": "contributed_to",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-03",
+      "validTo": "2026-06",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "project:young-founders-fund",
+      "to": "technology:attio",
+      "relation": "used_technology",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-03",
+      "validTo": "2026-06",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "project:young-founders-fund",
+      "to": "technology:chrome-extension",
+      "relation": "used_technology",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-03",
+      "validTo": "2026-06",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "project:young-founders-fund",
+      "to": "technology:custom-gpt",
+      "relation": "used_technology",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-03",
+      "validTo": "2026-06",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "project:young-founders-fund",
+      "to": "topic:founder-sourcing",
+      "relation": "about_topic",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": "2026-03",
+      "validTo": "2026-06",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "project:young-founders-fund",
+      "to": "organization:young-founders-fund",
+      "relation": "carried_out_for",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-03",
+      "validTo": "2026-06",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "project:young-founders-fund",
+      "to": "place:munich",
+      "relation": "located_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-03",
+      "validTo": "2026-06",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "project:academy-consult",
+      "relation": "contributed_to",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-05",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "project:academy-consult",
+      "to": "technology:figma",
+      "relation": "used_technology",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-05",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "project:academy-consult",
+      "to": "topic:recruiting",
+      "relation": "about_topic",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": "2025-05",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "project:academy-consult",
+      "to": "organization:academy-consult",
+      "relation": "carried_out_for",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-05",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "project:academy-consult",
+      "to": "place:munich",
+      "relation": "located_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-05",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "project:prediction-market-research",
+      "relation": "created",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ]
+    },
+    {
+      "from": "project:prediction-market-research",
+      "to": "technology:python",
+      "relation": "used_technology",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ]
+    },
+    {
+      "from": "project:prediction-market-research",
+      "to": "topic:prediction-markets",
+      "relation": "about_topic",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "project:process-intelligence",
+      "relation": "contributed_to",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-10",
+      "validTo": "2024-04",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "project:process-intelligence",
+      "to": "technology:bpmn",
+      "relation": "used_technology",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-10",
+      "validTo": "2024-04",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "project:process-intelligence",
+      "to": "topic:process-optimisation",
+      "relation": "about_topic",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": "2023-10",
+      "validTo": "2024-04",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "project:process-intelligence",
+      "to": "organization:junior-management-solutions",
+      "relation": "carried_out_for",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-10",
+      "validTo": "2024-04",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "organization:young-founders-fund",
+      "to": "place:munich",
+      "relation": "located_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "organization:academy-consult",
+      "to": "place:munich",
+      "relation": "located_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "organization:junior-management-solutions",
+      "to": "place:augsburg",
+      "relation": "located_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "role:snapshot-publisher",
+      "relation": "held_role",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2024-12",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:snapshot-publisher",
+      "to": "project:tum-startup-investment-snapshot",
+      "relation": "role_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2024-12",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "role:yff-project-study",
+      "relation": "held_role",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-03",
+      "validTo": "2026-06",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:yff-project-study",
+      "to": "organization:young-founders-fund",
+      "relation": "role_at",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-03",
+      "validTo": "2026-06",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:yff-project-study",
+      "to": "project:young-founders-fund",
+      "relation": "role_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2026-03",
+      "validTo": "2026-06",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "role:academy-consultant",
+      "relation": "held_role",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-05",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:academy-consultant",
+      "to": "organization:academy-consult",
+      "relation": "role_at",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-05",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:academy-consultant",
+      "to": "project:academy-consult",
+      "relation": "role_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-05",
+      "validTo": "present",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "role:academy-university-marketing",
+      "relation": "held_role",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-09",
+      "validTo": "2025-10",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:academy-university-marketing",
+      "to": "organization:academy-consult",
+      "relation": "role_at",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-09",
+      "validTo": "2025-10",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:academy-university-marketing",
+      "to": "project:academy-consult",
+      "relation": "role_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-09",
+      "validTo": "2025-10",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "role:academy-social-media",
+      "relation": "held_role",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-10",
+      "validTo": "2026-05",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:academy-social-media",
+      "to": "organization:academy-consult",
+      "relation": "role_at",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-10",
+      "validTo": "2026-05",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:academy-social-media",
+      "to": "project:academy-consult",
+      "relation": "role_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2025-10",
+      "validTo": "2026-05",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "role:jms-consultant",
+      "relation": "held_role",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-10",
+      "validTo": "2025-05",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:jms-consultant",
+      "to": "organization:junior-management-solutions",
+      "relation": "role_at",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-10",
+      "validTo": "2025-05",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:jms-consultant",
+      "to": "project:process-intelligence",
+      "relation": "role_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-10",
+      "validTo": "2025-05",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "capability:venture-research",
+      "relation": "has_capability",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot",
+        "evidence:snapshot-q1-2025",
+        "evidence:snapshot-q2-2025",
+        "evidence:snapshot-q3-2025",
+        "evidence:snapshot-q4-2025",
+        "evidence:snapshot-q1-2026",
+        "evidence:snapshot-q2-2026"
+      ]
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "capability:venture-research",
+      "relation": "demonstrates",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot",
+        "evidence:snapshot-q1-2025",
+        "evidence:snapshot-q2-2025",
+        "evidence:snapshot-q3-2025",
+        "evidence:snapshot-q4-2025",
+        "evidence:snapshot-q1-2026",
+        "evidence:snapshot-q2-2026"
+      ]
+    },
+    {
+      "from": "role:snapshot-publisher",
+      "to": "capability:venture-research",
+      "relation": "demonstrates",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot",
+        "evidence:snapshot-q1-2025",
+        "evidence:snapshot-q2-2025",
+        "evidence:snapshot-q3-2025",
+        "evidence:snapshot-q4-2025",
+        "evidence:snapshot-q1-2026",
+        "evidence:snapshot-q2-2026"
+      ]
+    },
+    {
+      "from": "capability:venture-research",
+      "to": "evidence:tum-startup-investment-snapshot",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "from": "capability:venture-research",
+      "to": "evidence:snapshot-q1-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q1-2025"
+      ]
+    },
+    {
+      "from": "capability:venture-research",
+      "to": "evidence:snapshot-q2-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q2-2025"
+      ]
+    },
+    {
+      "from": "capability:venture-research",
+      "to": "evidence:snapshot-q3-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q3-2025"
+      ]
+    },
+    {
+      "from": "capability:venture-research",
+      "to": "evidence:snapshot-q4-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q4-2025"
+      ]
+    },
+    {
+      "from": "capability:venture-research",
+      "to": "evidence:snapshot-q1-2026",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q1-2026"
+      ]
+    },
+    {
+      "from": "capability:venture-research",
+      "to": "evidence:snapshot-q2-2026",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q2-2026"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "capability:founder-sourcing",
+      "relation": "has_capability",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "project:young-founders-fund",
+      "to": "capability:founder-sourcing",
+      "relation": "demonstrates",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "role:yff-project-study",
+      "to": "capability:founder-sourcing",
+      "relation": "demonstrates",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "capability:founder-sourcing",
+      "to": "evidence:young-founders-fund",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "capability:market-research",
+      "relation": "has_capability",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ]
+    },
+    {
+      "from": "project:prediction-market-research",
+      "to": "capability:market-research",
+      "relation": "demonstrates",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ]
+    },
+    {
+      "from": "capability:market-research",
+      "to": "evidence:prediction-market-research",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "capability:process-modelling",
+      "relation": "has_capability",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "project:process-intelligence",
+      "to": "capability:process-modelling",
+      "relation": "demonstrates",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "role:jms-consultant",
+      "to": "capability:process-modelling",
+      "relation": "demonstrates",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "capability:process-modelling",
+      "to": "evidence:process-intelligence",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "capability:marketing",
+      "relation": "has_capability",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "project:academy-consult",
+      "to": "capability:marketing",
+      "relation": "demonstrates",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "role:academy-university-marketing",
+      "to": "capability:marketing",
+      "relation": "demonstrates",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "role:academy-social-media",
+      "to": "capability:marketing",
+      "relation": "demonstrates",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "capability:marketing",
+      "to": "evidence:academy-consult",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "project:young-founders-fund",
+      "to": "achievement:yff-grade",
+      "relation": "achieved",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund",
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "achievement:yff-grade",
+      "to": "evidence:young-founders-fund",
+      "relation": "evidenced_by",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "achievement:yff-grade",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "project:academy-consult",
+      "to": "achievement:academy-record",
+      "relation": "achieved",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "achievement:academy-record",
+      "to": "evidence:academy-consult",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "achievement:snapshot-six-editions",
+      "relation": "achieved",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot",
+        "evidence:snapshot-q1-2025",
+        "evidence:snapshot-q2-2025",
+        "evidence:snapshot-q3-2025",
+        "evidence:snapshot-q4-2025",
+        "evidence:snapshot-q1-2026",
+        "evidence:snapshot-q2-2026"
+      ]
+    },
+    {
+      "from": "achievement:snapshot-six-editions",
+      "to": "evidence:tum-startup-investment-snapshot",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "from": "achievement:snapshot-six-editions",
+      "to": "evidence:snapshot-q1-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q1-2025"
+      ]
+    },
+    {
+      "from": "achievement:snapshot-six-editions",
+      "to": "evidence:snapshot-q2-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q2-2025"
+      ]
+    },
+    {
+      "from": "achievement:snapshot-six-editions",
+      "to": "evidence:snapshot-q3-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q3-2025"
+      ]
+    },
+    {
+      "from": "achievement:snapshot-six-editions",
+      "to": "evidence:snapshot-q4-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q4-2025"
+      ]
+    },
+    {
+      "from": "achievement:snapshot-six-editions",
+      "to": "evidence:snapshot-q1-2026",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q1-2026"
+      ]
+    },
+    {
+      "from": "achievement:snapshot-six-editions",
+      "to": "evidence:snapshot-q2-2026",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q2-2026"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "interest:venture-capital",
+      "relation": "interested_in",
+      "epistemicStatus": "stated_interest",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": []
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "interest:ai",
+      "relation": "interested_in",
+      "epistemicStatus": "stated_interest",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": []
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "interest:entrepreneurship",
+      "relation": "interested_in",
+      "epistemicStatus": "stated_interest",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": []
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "interest:financial-markets",
+      "relation": "interested_in",
+      "epistemicStatus": "stated_interest",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": []
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "interest:technology-business",
+      "relation": "interested_in",
+      "epistemicStatus": "stated_interest",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": []
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "interest:international",
+      "relation": "interested_in",
+      "epistemicStatus": "stated_interest",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": []
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "evidence:tum-startup-investment-snapshot",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "from": "role:snapshot-publisher",
+      "to": "evidence:tum-startup-investment-snapshot",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "from": "topic:startup-funding",
+      "to": "evidence:tum-startup-investment-snapshot",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:tum-startup-investment-snapshot"
+      ]
+    },
+    {
+      "from": "project:young-founders-fund",
+      "to": "evidence:young-founders-fund",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "role:yff-project-study",
+      "to": "evidence:young-founders-fund",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "technology:attio",
+      "to": "evidence:young-founders-fund",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "technology:chrome-extension",
+      "to": "evidence:young-founders-fund",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "technology:custom-gpt",
+      "to": "evidence:young-founders-fund",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "topic:founder-sourcing",
+      "to": "evidence:young-founders-fund",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:young-founders-fund"
+      ]
+    },
+    {
+      "from": "project:academy-consult",
+      "to": "evidence:academy-consult",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "role:academy-consultant",
+      "to": "evidence:academy-consult",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "role:academy-university-marketing",
+      "to": "evidence:academy-consult",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "role:academy-social-media",
+      "to": "evidence:academy-consult",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "technology:figma",
+      "to": "evidence:academy-consult",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "topic:recruiting",
+      "to": "evidence:academy-consult",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:academy-consult"
+      ]
+    },
+    {
+      "from": "project:prediction-market-research",
+      "to": "evidence:prediction-market-research",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ]
+    },
+    {
+      "from": "technology:python",
+      "to": "evidence:prediction-market-research",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ]
+    },
+    {
+      "from": "topic:prediction-markets",
+      "to": "evidence:prediction-market-research",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:prediction-market-research"
+      ]
+    },
+    {
+      "from": "project:process-intelligence",
+      "to": "evidence:process-intelligence",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "role:jms-consultant",
+      "to": "evidence:process-intelligence",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "technology:bpmn",
+      "to": "evidence:process-intelligence",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "topic:process-optimisation",
+      "to": "evidence:process-intelligence",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:process-intelligence"
+      ]
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "evidence:snapshot-q1-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q1-2025"
+      ]
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "evidence:snapshot-q2-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q2-2025"
+      ]
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "evidence:snapshot-q3-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q3-2025"
+      ]
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "evidence:snapshot-q4-2025",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q4-2025"
+      ]
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "evidence:snapshot-q1-2026",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q1-2026"
+      ]
+    },
+    {
+      "from": "project:tum-startup-investment-snapshot",
+      "to": "evidence:snapshot-q2-2026",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:snapshot-q2-2026"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "language:german",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "language:english",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "language:french",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "language:hungarian",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "language:mandarin-chinese",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "place:munich",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "place:augsburg",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "place:beijing",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "institution:tum",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "institution:tsinghua",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "institution:university-of-augsburg",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "education:tum-management-and-technology",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "education:tsinghua-general-scholar-economics",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "education:augsburg-business-administration",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:snapshot-publisher",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:yff-project-study",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:academy-consultant",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:academy-university-marketing",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:academy-social-media",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:jms-consultant",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "organization:young-founders-fund",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "organization:academy-consult",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "organization:junior-management-solutions",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "topic:computer-engineering",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "topic:business-technology",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "inferred_relationship",
+      "confidence": 0.7,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "topic:china-study-experience",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "owner_confirmed",
+      "confidence": 0.9,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "evidence:home",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:home"
+      ]
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-10",
+      "summary": "Initial identity data from the public portfolio and owner-confirmed statements. No public output is generated.",
+      "nodeIds": [
+        "project:tum-startup-investment-snapshot",
+        "project:young-founders-fund",
+        "project:academy-consult",
+        "project:prediction-market-research",
+        "project:process-intelligence"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Added evidence-linked capabilities and achievements, contextual topics, temporal graph edges and pure validation. No UI or public output changes.",
+      "nodeIds": [
+        "capability:venture-research",
+        "capability:founder-sourcing",
+        "capability:market-research",
+        "capability:process-modelling",
+        "capability:marketing",
+        "achievement:yff-grade",
+        "achievement:academy-record",
+        "achievement:snapshot-six-editions",
+        "topic:computer-engineering",
+        "topic:business-technology",
+        "topic:china-study-experience"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Added visible background, project methods and Snapshot facts to the portfolio. Owner-confirmed status remains unchanged.",
+      "nodeIds": [
+        "education:tum-management-and-technology",
+        "education:tsinghua-general-scholar-economics",
+        "education:augsburg-business-administration",
+        "language:german",
+        "language:english",
+        "language:french",
+        "language:hungarian",
+        "language:mandarin-chinese",
+        "project:tum-startup-investment-snapshot",
+        "project:young-founders-fund",
+        "project:academy-consult",
+        "project:prediction-market-research",
+        "project:process-intelligence"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "summary": "Added the public GitHub mirror of this data to the profile links. No facts changed.",
+      "nodeIds": [
+        "person:johannes-kask"
+      ]
+    }
+  ]
+}
