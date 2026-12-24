@@ -469,6 +469,8 @@
     "feed.xml": "https://johanneskask.com/feed.xml",
     "llms.txt": "https://johanneskask.com/llms.txt",
     "llms-full.txt": "https://johanneskask.com/llms-full.txt",
-    "openapi.json": "https://johanneskask.com/openapi.json"
+    "openapi.json": "https://johanneskask.com/openapi.json",
+    ".well-known/ai-catalog.json": "https://johanneskask.com/.well-known/ai-catalog.json",
+    ".well-known/mcp/server-card.json": "https://johanneskask.com/.well-known/mcp/server-card.json"
   }
 }
