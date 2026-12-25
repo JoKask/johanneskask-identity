@@ -8,6 +8,8 @@ The website is the canonical source. This repository is a read-only mirror, upda
 
 The `worker/` directory contains the separate read-only MCP and REST service. Publishing this repository does not itself deploy or register a server. The private source repository runs the deployment workflow; see `worker/README.md` for verification and domain prerequisites.
 
+`server.json` describes the remote service for the Official MCP Registry, using the GitHub namespace `io.github.JoKask/johanneskask-profile`. Its presence here does not prove registry publication. The private source repository provides a manually triggered **Publish MCP Registry** workflow, with GitHub OIDC authentication and a public-registry verification step. No npm package or additional publishing secret is required. Metadata changes require a new version after the first publication; an identical active version can be safely retried.
+
 ## Files
 
 | File | Contents | Canonical address |

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.JoKask/johanneskask-profile",
+  "title": "Johannes Kask profile",
+  "description": "Read-only search and matching over Johannes Kask's evidence-backed public profile.",
+  "repository": {
+    "url": "https://github.com/JoKask/johanneskask-identity",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://johanneskask.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.johanneskask.com/mcp"
+    }
+  ]
+}
