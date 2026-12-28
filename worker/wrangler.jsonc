@@ -6,7 +6,13 @@
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
   "preview_urls": false,
-  "observability": { "enabled": false },
+  "observability": {
+    "redact_query_string": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    }
+  },
   "ratelimits": [{
     "name": "PUBLIC_RATE_LIMITER",
     "namespace_id": "10719",
