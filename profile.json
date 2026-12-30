@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-12-19",
-  "epistemicPolicy": "verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence, not independent grading certificates.",
+  "lastUpdated": "2026-12-30",
+  "epistemicPolicy": "verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence. private_document sources record documents reviewed privately, not publicly accessible certificates; they do not change owner_confirmed into independently verified public facts. Coursework is academic study, not professional expertise. Chinese A1.1 is a passed introductory course, not a certified CEFR language level.",
   "person": {
     "id": "person:johannes-kask",
     "type": "person",
@@ -53,7 +53,8 @@
         "epistemicStatus": "owner_confirmed",
         "sourceIds": [
           "source:owner-statement-2026-12-10",
-          "source:page-about"
+          "source:page-about",
+          "source:tum-grade-report-2026-11-17"
         ]
       },
       "period": {
@@ -63,20 +64,62 @@
       "isExchangeProgramme": false,
       "grade": {
         "value": 1.8,
-        "scale": "German, 1.0 (best) to 5.0 (fail)"
+        "scale": "German, 1.0 (best) to 5.0 (fail)",
+        "asOf": "2026-11-17",
+        "sourceIds": [
+          "source:tum-grade-report-2026-11-17"
+        ]
       },
       "modules": [
         {
-          "name": "Entrepreneurship",
-          "grade": 1
+          "name": "Foundations of Entrepreneurial Business",
+          "grade": 1,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
         },
         {
           "name": "Investment and Financial Management",
-          "grade": 1
+          "grade": 1,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
         },
         {
           "name": "Microeconomics",
-          "grade": 1.3
+          "grade": 1.3,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
+        },
+        {
+          "name": "Machine Learning for Business Analytics",
+          "grade": 1.7,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
+        },
+        {
+          "name": "Introduction to Data Science and Statistical Thinking",
+          "grade": 1.7,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
+        },
+        {
+          "name": "Corporate Finance",
+          "grade": 1.7,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
+        },
+        {
+          "name": "Chinese A1.1",
+          "grade": null,
+          "completion": "passed",
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
         }
       ],
       "epistemicStatus": "verified_public",
@@ -145,20 +188,32 @@
       "isExchangeProgramme": false,
       "grade": {
         "value": 2,
-        "scale": "German, 1.0 (best) to 5.0 (fail)"
+        "scale": "German, 1.0 (best) to 5.0 (fail)",
+        "sourceIds": [
+          "source:owner-statement-2026-12-10"
+        ]
       },
       "modules": [
         {
           "name": "Mathematics I",
-          "grade": 1.3
+          "grade": 1.3,
+          "sourceIds": [
+            "source:augsburg-transcript-2024-09-18"
+          ]
         },
         {
           "name": "Accounting I",
-          "grade": 1.3
+          "grade": 1.3,
+          "sourceIds": [
+            "source:augsburg-transcript-2024-09-18"
+          ]
         },
         {
           "name": "Statistics I",
-          "grade": 1
+          "grade": 1,
+          "sourceIds": [
+            "source:augsburg-transcript-2024-09-18"
+          ]
         }
       ],
       "epistemicStatus": "verified_public",

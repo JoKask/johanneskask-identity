@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-12-19",
-  "epistemicPolicy": "verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence, not independent grading certificates.",
+  "lastUpdated": "2026-12-30",
+  "epistemicPolicy": "verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence. private_document sources record documents reviewed privately, not publicly accessible certificates; they do not change owner_confirmed into independently verified public facts. Coursework is academic study, not professional expertise. Chinese A1.1 is a passed introductory course, not a certified CEFR language level.",
   "person": {
     "id": "person:johannes-kask",
     "type": "person",
@@ -78,6 +78,24 @@
     }
   ],
   "places": [
+    {
+      "id": "place:berlin",
+      "type": "place",
+      "name": "Berlin, Germany",
+      "country": "Germany",
+      "city": "Berlin",
+      "kind": "earlier_study_and_work",
+      "context": "Four-week internship at ReCoTech GmbH, not a second home base.",
+      "period": {
+        "start": "2023-07",
+        "end": "2023-07"
+      },
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about",
+        "source:recotech-internship-reference"
+      ]
+    },
     {
       "id": "place:munich",
       "type": "place",
@@ -183,7 +201,8 @@
         "epistemicStatus": "owner_confirmed",
         "sourceIds": [
           "source:owner-statement-2026-12-10",
-          "source:page-about"
+          "source:page-about",
+          "source:tum-grade-report-2026-11-17"
         ]
       },
       "period": {
@@ -193,20 +212,62 @@
       "isExchangeProgramme": false,
       "grade": {
         "value": 1.8,
-        "scale": "German, 1.0 (best) to 5.0 (fail)"
+        "scale": "German, 1.0 (best) to 5.0 (fail)",
+        "asOf": "2026-11-17",
+        "sourceIds": [
+          "source:tum-grade-report-2026-11-17"
+        ]
       },
       "modules": [
         {
-          "name": "Entrepreneurship",
-          "grade": 1
+          "name": "Foundations of Entrepreneurial Business",
+          "grade": 1,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
         },
         {
           "name": "Investment and Financial Management",
-          "grade": 1
+          "grade": 1,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
         },
         {
           "name": "Microeconomics",
-          "grade": 1.3
+          "grade": 1.3,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
+        },
+        {
+          "name": "Machine Learning for Business Analytics",
+          "grade": 1.7,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
+        },
+        {
+          "name": "Introduction to Data Science and Statistical Thinking",
+          "grade": 1.7,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
+        },
+        {
+          "name": "Corporate Finance",
+          "grade": 1.7,
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
+        },
+        {
+          "name": "Chinese A1.1",
+          "grade": null,
+          "completion": "passed",
+          "sourceIds": [
+            "source:tum-grade-report-2026-11-17"
+          ]
         }
       ],
       "epistemicStatus": "verified_public",
@@ -275,20 +336,32 @@
       "isExchangeProgramme": false,
       "grade": {
         "value": 2,
-        "scale": "German, 1.0 (best) to 5.0 (fail)"
+        "scale": "German, 1.0 (best) to 5.0 (fail)",
+        "sourceIds": [
+          "source:owner-statement-2026-12-10"
+        ]
       },
       "modules": [
         {
           "name": "Mathematics I",
-          "grade": 1.3
+          "grade": 1.3,
+          "sourceIds": [
+            "source:augsburg-transcript-2024-09-18"
+          ]
         },
         {
           "name": "Accounting I",
-          "grade": 1.3
+          "grade": 1.3,
+          "sourceIds": [
+            "source:augsburg-transcript-2024-09-18"
+          ]
         },
         {
           "name": "Statistics I",
-          "grade": 1
+          "grade": 1,
+          "sourceIds": [
+            "source:augsburg-transcript-2024-09-18"
+          ]
         }
       ],
       "epistemicStatus": "verified_public",
@@ -298,6 +371,19 @@
     }
   ],
   "organizations": [
+    {
+      "id": "organization:recotech",
+      "type": "organization",
+      "name": "ReCoTech GmbH",
+      "kind": "company",
+      "description": "Company where Johannes completed a four-week business and operations internship.",
+      "locationId": "place:berlin",
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about",
+        "source:recotech-internship-reference"
+      ]
+    },
     {
       "id": "organization:young-founders-fund",
       "type": "organization",
@@ -336,6 +422,29 @@
     }
   ],
   "roles": [
+    {
+      "id": "role:recotech-intern",
+      "type": "role",
+      "name": "Business & Operations Intern",
+      "title": "Business & Operations Intern",
+      "organizationId": "organization:recotech",
+      "period": {
+        "start": "2023-07",
+        "end": "2023-07"
+      },
+      "projectIds": [],
+      "activities": [
+        "Four-week internship at ReCoTech GmbH",
+        "Develop four Excel import templates with VBA to detect duplicates and format errors and display clear error messages",
+        "Write and structure user stories in GitLab",
+        "Present results to stakeholders in English"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about",
+        "source:recotech-internship-reference"
+      ]
+    },
     {
       "id": "role:snapshot-publisher",
       "type": "role",
@@ -576,11 +685,12 @@
       "teamSize": 3,
       "locationId": "place:munich",
       "activities": [
-        "Structure the DACH startup database",
-        "Build the investor and LP database",
-        "Connect scouting submissions to Attio with a Chrome extension for LinkedIn Sales Navigator",
-        "Interview scouts and more than ten founders",
-        "Develop a Founder Handbook and FounderOS, a founder support hub based on a custom GPT"
+        "In a team of three, structure and enrich the DACH startup database, removing duplicates and unclear founder matches",
+        "Analyse founder backgrounds to inform scout placement across cities, universities, employers and programmes",
+        "Build a scout platform with Campus Scout and Venture Scout tracks, applications, onboarding and startup submissions to Attio",
+        "Develop a Chrome extension supporting human review and transfer of LinkedIn Sales Navigator results to Attio",
+        "Build a searchable investor and LP database with investment relationships, filters and directional investor matching",
+        "Conduct 11 semi-structured founder interviews and translate recurring needs into FounderOS, a support hub with Custom GPT, templates, tools and funding resources"
       ],
       "metrics": [
         {
@@ -609,42 +719,80 @@
         },
         {
           "label": "Investor organisations",
-          "value": 13000,
+          "value": 13187,
           "unit": "organisations",
           "approximate": false,
-          "bound": "more_than",
-          "asOf": "2026-12",
+          "bound": "exact",
+          "asOf": "2026-05",
           "epistemicStatus": "verified_public",
           "sourceIds": [
+            "source:yff-project-report",
             "source:page-young-founders-fund"
           ]
         },
         {
           "label": "People in investor database",
-          "value": 31000,
+          "value": 31380,
           "unit": "people",
           "approximate": false,
-          "bound": "more_than",
-          "asOf": "2026-12",
+          "bound": "exact",
+          "asOf": "2026-05",
           "epistemicStatus": "verified_public",
           "sourceIds": [
+            "source:yff-project-report",
             "source:page-young-founders-fund"
           ]
         },
         {
           "label": "Founder interviews",
-          "value": 10,
+          "value": 11,
           "unit": "interviews",
           "approximate": false,
-          "bound": "more_than",
-          "asOf": "2026-12",
+          "bound": "exact",
+          "asOf": "2026-03",
           "epistemicStatus": "verified_public",
           "sourceIds": [
+            "source:yff-project-report",
+            "source:page-young-founders-fund"
+          ]
+        },
+        {
+          "label": "Usable founder profiles in hotspot analysis",
+          "value": 4316,
+          "unit": "profiles",
+          "approximate": false,
+          "bound": "exact",
+          "asOf": "2026-05",
+          "epistemicStatus": "verified_public",
+          "sourceIds": [
+            "source:yff-project-report",
             "source:page-young-founders-fund"
           ]
         }
       ],
-      "findings": [],
+      "findings": [
+        {
+          "statement": "The team delivered infrastructure prepared for introduction; the report does not establish continuous production use, investments secured or measured time savings.",
+          "epistemicStatus": "owner_confirmed",
+          "sourceIds": [
+            "source:yff-project-report"
+          ]
+        },
+        {
+          "statement": "The 4,316 usable founder profiles form a separate analysis sample, not the startup database. Hotspot findings are directional, not a representative census.",
+          "epistemicStatus": "owner_confirmed",
+          "sourceIds": [
+            "source:yff-project-report"
+          ]
+        },
+        {
+          "statement": "FounderOS provides resources for recurring questions, not company-specific strategic, financial or legal advice.",
+          "epistemicStatus": "owner_confirmed",
+          "sourceIds": [
+            "source:yff-project-report"
+          ]
+        }
+      ],
       "technologyIds": [
         "technology:attio",
         "technology:chrome-extension",
@@ -816,17 +964,18 @@
       "type": "achievement",
       "name": "Project study grade 1.0",
       "projectId": "project:young-founders-fund",
-      "description": "Graded 1.0, the best grade in the German grading system. Owner-confirmed and reported in the case study; no independent grading certificate is supplied.",
+      "description": "Graded 1.0, the best grade in the German grading system. Documented in the TUM grade report dated 17 November 2026, reviewed privately on 30 December 2026. The document is not publicly available; the case study is self-reported.",
       "metric": {
         "label": "Grade",
         "value": 1,
         "unit": "German grade",
         "approximate": false,
         "bound": "exact",
-        "asOf": "2026-12",
+        "asOf": "2026-11",
         "epistemicStatus": "owner_confirmed",
         "sourceIds": [
-          "source:owner-statement-2026-12-10"
+          "source:owner-statement-2026-12-10",
+          "source:tum-grade-report-2026-11-17"
         ]
       },
       "evidenceIds": [
@@ -836,6 +985,7 @@
       "epistemicStatus": "owner_confirmed",
       "sourceIds": [
         "source:owner-statement-2026-12-10",
+        "source:tum-grade-report-2026-11-17",
         "source:page-young-founders-fund",
         "source:page-about"
       ]
@@ -1394,6 +1544,7 @@
         "language:french",
         "language:hungarian",
         "language:mandarin-chinese",
+        "place:berlin",
         "place:munich",
         "place:augsburg",
         "place:beijing",
@@ -1403,12 +1554,14 @@
         "education:tum-management-and-technology",
         "education:tsinghua-general-scholar-economics",
         "education:augsburg-business-administration",
+        "role:recotech-intern",
         "role:snapshot-publisher",
         "role:yff-project-study",
         "role:academy-consultant",
         "role:academy-university-marketing",
         "role:academy-social-media",
         "role:jms-consultant",
+        "organization:recotech",
         "organization:young-founders-fund",
         "organization:academy-consult",
         "organization:junior-management-solutions",
@@ -1440,6 +1593,48 @@
   ],
   "sources": [
     {
+      "id": "source:tum-grade-report-2026-11-17",
+      "type": "source",
+      "name": "TUM grade report reviewed privately",
+      "kind": "private_document",
+      "url": null,
+      "issuer": "Technical University of Munich",
+      "documentDate": "2026-11-17",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "retrieved": "2026-12-30"
+    },
+    {
+      "id": "source:augsburg-transcript-2024-09-18",
+      "type": "source",
+      "name": "Augsburg transcript reviewed privately",
+      "kind": "private_document",
+      "url": null,
+      "issuer": "University of Augsburg",
+      "documentDate": "2024-09-18",
+      "pages": [
+        5
+      ],
+      "retrieved": "2026-12-30"
+    },
+    {
+      "id": "source:recotech-internship-reference",
+      "type": "source",
+      "name": "ReCoTech internship reference reviewed privately",
+      "kind": "private_document",
+      "url": null,
+      "issuer": "ReCoTech GmbH",
+      "pages": [
+        6,
+        7
+      ],
+      "retrieved": "2026-12-30"
+    },
+    {
       "id": "source:page-home",
       "type": "source",
       "name": "Home page of johanneskask.com",
@@ -1462,6 +1657,24 @@
       "kind": "owner_statement",
       "url": null,
       "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:yff-project-report",
+      "type": "source",
+      "name": "YFF team project presentation reviewed privately",
+      "kind": "private_document",
+      "url": null,
+      "issuer": "YFF project study team",
+      "pages": [
+        3,
+        15,
+        26,
+        29,
+        32,
+        38,
+        40
+      ],
+      "retrieved": "2026-12-30"
     },
     {
       "id": "source:page-tum-startup-investment-snapshot",
@@ -1613,6 +1826,19 @@
       "confidence": 0.9,
       "validFrom": null,
       "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "place:berlin",
+      "relation": "stayed_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-07",
+      "validTo": "2023-07",
       "assertedOn": "2026-12-11",
       "evidenceIds": [
         "evidence:about"
@@ -2139,6 +2365,19 @@
       ]
     },
     {
+      "from": "organization:recotech",
+      "to": "place:berlin",
+      "relation": "located_in",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
       "from": "organization:young-founders-fund",
       "to": "place:munich",
       "relation": "located_in",
@@ -2172,6 +2411,32 @@
       "confidence": 1,
       "validFrom": null,
       "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "person:johannes-kask",
+      "to": "role:recotech-intern",
+      "relation": "held_role",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-07",
+      "validTo": "2023-07",
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "role:recotech-intern",
+      "to": "organization:recotech",
+      "relation": "role_at",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": "2023-07",
+      "validTo": "2023-07",
       "assertedOn": "2026-12-11",
       "evidenceIds": [
         "evidence:about"
@@ -3439,6 +3704,19 @@
       ]
     },
     {
+      "from": "place:berlin",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
       "from": "place:munich",
       "to": "evidence:about",
       "relation": "evidenced_by",
@@ -3556,6 +3834,19 @@
       ]
     },
     {
+      "from": "role:recotech-intern",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
       "from": "role:snapshot-publisher",
       "to": "evidence:about",
       "relation": "evidenced_by",
@@ -3622,6 +3913,19 @@
     },
     {
       "from": "role:jms-consultant",
+      "to": "evidence:about",
+      "relation": "evidenced_by",
+      "epistemicStatus": "verified_public",
+      "confidence": 1,
+      "validFrom": null,
+      "validTo": null,
+      "assertedOn": "2026-12-11",
+      "evidenceIds": [
+        "evidence:about"
+      ]
+    },
+    {
+      "from": "organization:recotech",
       "to": "evidence:about",
       "relation": "evidenced_by",
       "epistemicStatus": "verified_public",
@@ -3778,6 +4082,16 @@
       "summary": "Added the public GitHub mirror of this data to the profile links. No facts changed.",
       "nodeIds": [
         "person:johannes-kask"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "summary": "Added selected coursework and ReCoTech activities, YFF team methodology and exact dated project metrics, with private-document provenance. Original documents remain private.",
+      "nodeIds": [
+        "education:tum-management-and-technology",
+        "role:recotech-intern",
+        "project:young-founders-fund",
+        "achievement:yff-grade"
       ]
     }
   ]

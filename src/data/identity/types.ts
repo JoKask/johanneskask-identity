@@ -93,7 +93,11 @@ export interface SourceNode {
   id: NodeId<"source">;
   type: "source";
   name: string;
-  kind: "public_page" | "public_post" | "owner_statement";
+  kind: "public_page" | "public_post" | "owner_statement" | "private_document";
+  /** Public-safe provenance only; never an uploaded file path or private download URL. */
+  issuer?: string;
+  documentDate?: `${number}-${number}-${number}`;
+  pages?: readonly number[];
   /** Public address, or null for a statement Johannes made directly. */
   url: string | null;
   /** Day the source was last read or the statement was made. */
@@ -140,8 +144,8 @@ interface EducationBase extends BaseNode<"education"> {
   department: string | null;
   focus: Fact | null;
   period: Period;
-  grade: { value: number; scale: "German, 1.0 (best) to 5.0 (fail)" } | null;
-  modules: readonly { name: string; grade: number | null }[];
+  grade: { value: number; scale: "German, 1.0 (best) to 5.0 (fail)"; asOf?: `${number}-${number}-${number}`; sourceIds?: NonEmpty<NodeId<"source">> } | null;
+  modules: readonly { name: string; grade: number | null; completion?: "passed"; sourceIds?: NonEmpty<NodeId<"source">> }[];
 }
 
 export type EducationNode =
@@ -159,12 +163,13 @@ export type EducationNode =
     });
 
 export interface OrganizationNode extends BaseNode<"organization"> {
-  kind: "venture_fund" | "student_consultancy";
+  kind: "venture_fund" | "student_consultancy" | "company";
   description: string;
   locationId: NodeId<"place">;
 }
 
 export interface MembershipRoleNode extends BaseNode<"role"> {
+  activities?: readonly string[];
   organizationId: NodeId<"organization"> | null;
   title: string;
   period: Period;

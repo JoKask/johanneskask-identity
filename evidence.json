@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-12-19",
-  "epistemicPolicy": "verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence, not independent grading certificates.",
+  "lastUpdated": "2026-12-30",
+  "epistemicPolicy": "verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence. private_document sources record documents reviewed privately, not publicly accessible certificates; they do not change owner_confirmed into independently verified public facts. Coursework is academic study, not professional expertise. Chinese A1.1 is a passed introductory course, not a certified CEFR language level.",
   "evidence": [
     {
       "id": "evidence:tum-startup-investment-snapshot",
@@ -207,6 +207,7 @@
         "language:french",
         "language:hungarian",
         "language:mandarin-chinese",
+        "place:berlin",
         "place:munich",
         "place:augsburg",
         "place:beijing",
@@ -216,12 +217,14 @@
         "education:tum-management-and-technology",
         "education:tsinghua-general-scholar-economics",
         "education:augsburg-business-administration",
+        "role:recotech-intern",
         "role:snapshot-publisher",
         "role:yff-project-study",
         "role:academy-consultant",
         "role:academy-university-marketing",
         "role:academy-social-media",
         "role:jms-consultant",
+        "organization:recotech",
         "organization:young-founders-fund",
         "organization:academy-consult",
         "organization:junior-management-solutions",
@@ -253,6 +256,48 @@
   ],
   "sources": [
     {
+      "id": "source:tum-grade-report-2026-11-17",
+      "type": "source",
+      "name": "TUM grade report reviewed privately",
+      "kind": "private_document",
+      "url": null,
+      "issuer": "Technical University of Munich",
+      "documentDate": "2026-11-17",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "retrieved": "2026-12-30"
+    },
+    {
+      "id": "source:augsburg-transcript-2024-09-18",
+      "type": "source",
+      "name": "Augsburg transcript reviewed privately",
+      "kind": "private_document",
+      "url": null,
+      "issuer": "University of Augsburg",
+      "documentDate": "2024-09-18",
+      "pages": [
+        5
+      ],
+      "retrieved": "2026-12-30"
+    },
+    {
+      "id": "source:recotech-internship-reference",
+      "type": "source",
+      "name": "ReCoTech internship reference reviewed privately",
+      "kind": "private_document",
+      "url": null,
+      "issuer": "ReCoTech GmbH",
+      "pages": [
+        6,
+        7
+      ],
+      "retrieved": "2026-12-30"
+    },
+    {
       "id": "source:page-home",
       "type": "source",
       "name": "Home page of johanneskask.com",
@@ -275,6 +320,24 @@
       "kind": "owner_statement",
       "url": null,
       "retrieved": "2026-12-10"
+    },
+    {
+      "id": "source:yff-project-report",
+      "type": "source",
+      "name": "YFF team project presentation reviewed privately",
+      "kind": "private_document",
+      "url": null,
+      "issuer": "YFF project study team",
+      "pages": [
+        3,
+        15,
+        26,
+        29,
+        32,
+        38,
+        40
+      ],
+      "retrieved": "2026-12-30"
     },
     {
       "id": "source:page-tum-startup-investment-snapshot",

@@ -192,6 +192,9 @@ function index(bundle: CanonicalIdentityBundle): RecordEntry[] {
         add("department", node.department);
         if (node.focus)
           add("focus", node.focus.statement, node.focus.epistemicStatus, node.focus.sourceIds);
+        node.modules.forEach((module, i) =>
+          add(`modules.${i}`, module.name, module.sourceIds ? "owner_confirmed" : node.epistemicStatus, module.sourceIds ?? node.sourceIds),
+        );
         add("programmeKind", node.programmeKind.replaceAll("_", " "));
         const institution = bundle.institutions.find((item) => item.id === node.institutionId);
         if (institution) {
@@ -240,10 +243,14 @@ function index(bundle: CanonicalIdentityBundle): RecordEntry[] {
         anchorIds = [...node.demonstratedByIds];
         add("description", node.description);
         break;
-      case "role":
-        anchorIds = [...node.projectIds];
+      case "role": {
+        anchorIds = node.projectIds.length ? [...node.projectIds] : [node.id];
         add("title", node.title);
+        node.activities?.forEach((activity, i) => add(`activities.${i}`, activity));
+        const org = bundle.organizations.find(item => item.id === node.organizationId);
+        if (org) add("organization.name", org.name);
         break;
+      }
       case "achievement":
         anchorIds = [node.projectId];
         add("description", node.description);
@@ -462,6 +469,7 @@ function evaluate(bundle: CanonicalIdentityBundle, criterion: string): Criterion
           )
     )
       continue;
+    if (entry.node.type === "education" && /\b(professional|practical|industry|work experience|engineering experience)\b/.test(text)) continue;
     const allTokens = unique(entry.fields.flatMap((field) => tokens(field.text)));
     if (!requested.every((word) => allTokens.includes(word))) continue;
     // Fluency is only supported by the actual language level, never a related place.

@@ -22,6 +22,16 @@ Degree study; not a claim of completion.
 
 Computer Engineering focus
 
+Grade: 1.8. German, 1.0 (best) to 5.0 (fail). Current grade as of 2026-11-17, not a completed-degree grade.
+
+Module: Foundations of Entrepreneurial Business, grade 1.
+Module: Investment and Financial Management, grade 1.
+Module: Microeconomics, grade 1.3.
+Module: Machine Learning for Business Analytics, grade 1.7.
+Module: Introduction to Data Science and Statistical Thinking, grade 1.7.
+Module: Corporate Finance, grade 1.7.
+Module: Chinese A1.1, passed.
+
 ### Visiting Student, General Scholar in Economics, Tsinghua University
 
 2026-09 — 2027-01. Status: verified_public.
@@ -32,6 +42,12 @@ Independent visiting study arranged by Johannes himself. It is not an exchange p
 
 Hosted at the School of Economics and Management (SEM)
 
+
+
+Module: Econometrics.
+Module: Intermediate Microeconomics.
+Module: Chinese Economic History.
+
 ### B.Sc. Business Administration, University of Augsburg
 
 2023-10 — 2024-09. Status: verified_public.
@@ -41,6 +57,12 @@ Hosted at the School of Economics and Management (SEM)
 Transferred before completing the degree.
 
 
+
+Grade: 2. German, 1.0 (best) to 5.0 (fail).
+
+Module: Mathematics I, grade 1.3.
+Module: Accounting I, grade 1.3.
+Module: Statistics I, grade 1.
 
 ## Verified projects and publications
 
@@ -102,25 +124,35 @@ Client disclosure: not_applicable.
 
 - Role: Project Study, Venture Operations and Infrastructure (2026-03 — 2026-06)
 
-- Structure the DACH startup database
+- In a team of three, structure and enrich the DACH startup database, removing duplicates and unclear founder matches
 
-- Build the investor and LP database
+- Analyse founder backgrounds to inform scout placement across cities, universities, employers and programmes
 
-- Connect scouting submissions to Attio with a Chrome extension for LinkedIn Sales Navigator
+- Build a scout platform with Campus Scout and Venture Scout tracks, applications, onboarding and startup submissions to Attio
 
-- Interview scouts and more than ten founders
+- Develop a Chrome extension supporting human review and transfer of LinkedIn Sales Navigator results to Attio
 
-- Develop a Founder Handbook and FounderOS, a founder support hub based on a custom GPT
+- Build a searchable investor and LP database with investment relationships, filters and directional investor matching
+
+- Conduct 11 semi-structured founder interviews and translate recurring needs into FounderOS, a support hub with Custom GPT, templates, tools and funding resources
 
 - DACH startups: 10719 startups (verified_public, as of 2026-12; sources: source:page-young-founders-fund).
 
 - Startups with identified founders: approximately 60 percent (verified_public, as of 2026-12; sources: source:page-young-founders-fund).
 
-- Investor organisations: more than 13000 organisations (verified_public, as of 2026-12; sources: source:page-young-founders-fund).
+- Investor organisations: 13187 organisations (verified_public, as of 2026-05; sources: source:yff-project-report, source:page-young-founders-fund).
 
-- People in investor database: more than 31000 people (verified_public, as of 2026-12; sources: source:page-young-founders-fund).
+- People in investor database: 31380 people (verified_public, as of 2026-05; sources: source:yff-project-report, source:page-young-founders-fund).
 
-- Founder interviews: more than 10 interviews (verified_public, as of 2026-12; sources: source:page-young-founders-fund).
+- Founder interviews: 11 interviews (verified_public, as of 2026-03; sources: source:yff-project-report, source:page-young-founders-fund).
+
+- Usable founder profiles in hotspot analysis: 4316 profiles (verified_public, as of 2026-05; sources: source:yff-project-report, source:page-young-founders-fund).
+
+- The team delivered infrastructure prepared for introduction; the report does not establish continuous production use, investments secured or measured time savings. (owner_confirmed)
+
+- The 4,316 usable founder profiles form a separate analysis sample, not the startup database. Hotspot findings are directional, not a representative census. (owner_confirmed)
+
+- FounderOS provides resources for recurring questions, not company-specific strategic, financial or legal advice. (owner_confirmed)
 
 - Evidence: [Young Founders Fund × TUM Project Study case study](https://johanneskask.com/work/young-founders-fund) (verified_public)
 
@@ -210,17 +242,57 @@ Client disclosure: anonymised.
 
 ## Roles
 
-- Founder & Publisher: 2024-12 — present (verified_public).
+- Business & Operations Intern at ReCoTech GmbH: 2023-07 — 2023-07 (verified_public). Four-week internship at ReCoTech GmbH. Develop four Excel import templates with VBA to detect duplicates and format errors and display clear error messages. Write and structure user stories in GitLab. Present results to stakeholders in English
 
-- Project Study, Venture Operations and Infrastructure: 2026-03 — 2026-06 (verified_public).
+- Founder & Publisher: 2024-12 — present (verified_public). 
 
-- Consultant: 2025-05 — present (verified_public).
+- Project Study, Venture Operations and Infrastructure at Young Founders Fund: 2026-03 — 2026-06 (verified_public). 
 
-- Team Lead University Marketing: 2025-09 — 2025-10 (verified_public).
+- Consultant at Academy Consult München e.V.: 2025-05 — present (verified_public). 
 
-- Team Lead Social Media: 2025-10 — 2026-05 (verified_public).
+- Team Lead University Marketing at Academy Consult München e.V.: 2025-09 — 2025-10 (verified_public). 
 
-- Consultant: 2023-10 — 2025-05 (verified_public).
+- Team Lead Social Media at Academy Consult München e.V.: 2025-10 — 2026-05 (verified_public). 
+
+- Consultant at Junior Management Solutions e.V.: 2023-10 — 2025-05 (verified_public). 
+
+## Sources
+
+TUM grade report reviewed privately (private document reviewed 2026-12-30; issuer Technical University of Munich; dated 2026-11-17; pages 1, 2, 3, 4; no public URL)
+
+Augsburg transcript reviewed privately (private document reviewed 2026-12-30; issuer University of Augsburg; dated 2024-09-18; pages 5; no public URL)
+
+ReCoTech internship reference reviewed privately (private document reviewed 2026-12-30; issuer ReCoTech GmbH; pages 6, 7; no public URL)
+
+[Home page of johanneskask.com](https://johanneskask.com/)
+
+[About page of johanneskask.com](https://johanneskask.com/about)
+
+Statement by Johannes Kask, 10 December 2026 (owner statement, no public URL)
+
+YFF team project presentation reviewed privately (private document reviewed 2026-12-30; issuer YFF project study team; pages 3, 15, 26, 29, 32, 38, 40; no public URL)
+
+[Case study, tum-startup-investment-snapshot](https://johanneskask.com/work/tum-startup-investment-snapshot)
+
+[Case study, young-founders-fund](https://johanneskask.com/work/young-founders-fund)
+
+[Case study, academy-consult](https://johanneskask.com/work/academy-consult)
+
+[Case study, prediction-market-research](https://johanneskask.com/work/prediction-market-research)
+
+[Case study, process-intelligence](https://johanneskask.com/work/process-intelligence)
+
+[Snapshot q1-2025](https://lnkd.in/p/gdgRZsfx)
+
+[Snapshot q2-2025](https://lnkd.in/p/gCvpz-Gb)
+
+[Snapshot q3-2025](https://lnkd.in/p/gMwsFYGJ)
+
+[Snapshot q4-2025](https://lnkd.in/p/gwWEuh9T)
+
+[Snapshot q1-2026](https://lnkd.in/p/g7Ys55SK)
+
+[Snapshot q2-2026](https://lnkd.in/p/gqyGuGSf)
 
 ## Capabilities shown by this work
 
@@ -272,7 +344,7 @@ Status: inferred_relationship.
 
 ## Achievements
 
-- Project study grade 1.0: Graded 1.0, the best grade in the German grading system. Owner-confirmed and reported in the case study; no independent grading certificate is supplied. (owner_confirmed; evidence: evidence:young-founders-fund, evidence:about).
+- Project study grade 1.0: Graded 1.0, the best grade in the German grading system. Documented in the TUM grade report dated 17 November 2026, reviewed privately on 30 December 2026. The document is not publicly available; the case study is self-reported. (owner_confirmed; evidence: evidence:young-founders-fund, evidence:about).
 
 - Recruitment application record: The application record held for two semesters and has since been broken. No application count is published. (verified_public; evidence: evidence:academy-consult).
 
@@ -306,7 +378,7 @@ Status: inferred_relationship.
 
 ## Epistemic policy
 
-verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence, not independent grading certificates.
+verified_public means documented on a cited public page, not independently audited; owner_confirmed means supplied by Johannes; inferred_relationship means an explicitly identified interpretation; stated_interest means an expressed interest only; planned_or_aspirational means a plan, not completed experience. Confidence is a fixed policy weight, not a statistical probability. Interests are never professional experience. Independent projects are not institutionally endorsed by TUM or Tsinghua. Tsinghua is independent visiting study, not an exchange programme. Munich is the only home base. The client remains anonymised; third parties appear only as aggregate counts. Case studies are self-reported evidence. private_document sources record documents reviewed privately, not publicly accessible certificates; they do not change owner_confirmed into independently verified public facts. Coursework is academic study, not professional expertise. Chinese A1.1 is a passed introductory course, not a certified CEFR language level.
 
 ## Institutional non-endorsement
 
