@@ -348,6 +348,139 @@
       "epistemicStatus": "verified_public"
     }
   ],
+  "roles": [
+    {
+      "id": "role:recotech-intern",
+      "type": "role",
+      "name": "Business & Operations Intern",
+      "title": "Business & Operations Intern",
+      "organizationId": "organization:recotech",
+      "period": {
+        "start": "2023-07",
+        "end": "2023-07"
+      },
+      "projectIds": [],
+      "activities": [
+        "Four-week internship at ReCoTech GmbH",
+        "Develop four Excel import templates with VBA to detect duplicates and format errors and display clear error messages",
+        "Write and structure user stories in GitLab",
+        "Present results to stakeholders in English"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about",
+        "source:recotech-internship-reference"
+      ]
+    },
+    {
+      "id": "role:snapshot-publisher",
+      "type": "role",
+      "name": "Founder & Publisher",
+      "title": "Founder & Publisher",
+      "organizationId": null,
+      "period": {
+        "start": "2024-12",
+        "end": "present"
+      },
+      "projectIds": [
+        "project:tum-startup-investment-snapshot"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:yff-project-study",
+      "type": "role",
+      "name": "Project Study, Venture Operations and Infrastructure",
+      "title": "Project Study, Venture Operations and Infrastructure",
+      "organizationId": "organization:young-founders-fund",
+      "period": {
+        "start": "2026-03",
+        "end": "2026-06"
+      },
+      "projectIds": [
+        "project:young-founders-fund"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:academy-consultant",
+      "type": "role",
+      "name": "Consultant",
+      "title": "Consultant",
+      "organizationId": "organization:academy-consult",
+      "period": {
+        "start": "2025-05",
+        "end": "present"
+      },
+      "projectIds": [
+        "project:academy-consult"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:academy-university-marketing",
+      "type": "role",
+      "name": "Team Lead University Marketing",
+      "title": "Team Lead University Marketing",
+      "organizationId": "organization:academy-consult",
+      "period": {
+        "start": "2025-09",
+        "end": "2025-10"
+      },
+      "projectIds": [
+        "project:academy-consult"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:academy-social-media",
+      "type": "role",
+      "name": "Team Lead Social Media",
+      "title": "Team Lead Social Media",
+      "organizationId": "organization:academy-consult",
+      "period": {
+        "start": "2025-10",
+        "end": "2026-05"
+      },
+      "projectIds": [
+        "project:academy-consult"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    },
+    {
+      "id": "role:jms-consultant",
+      "type": "role",
+      "name": "Consultant",
+      "title": "Consultant",
+      "organizationId": "organization:junior-management-solutions",
+      "period": {
+        "start": "2023-10",
+        "end": "2025-05"
+      },
+      "projectIds": [
+        "project:process-intelligence"
+      ],
+      "epistemicStatus": "verified_public",
+      "sourceIds": [
+        "source:page-about"
+      ]
+    }
+  ],
   "capabilities": [
     {
       "id": "capability:venture-research",

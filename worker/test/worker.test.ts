@@ -17,6 +17,18 @@ const samples: Record<keyof typeof TOOL_SCHEMAS, unknown> = {
   match_opportunity: { roleDescription: "Python; quantum surgery" }, get_profile_updates: {},
 };
 describe("public Worker", () => {
+  it("serves selected coursework and dated YFF metrics through the MCP transport", async () => {
+    const response = await rpc("tools/call", { name: "get_profile_overview", arguments: { detailLevel: "full" } });
+    const result = await response.json();
+    const profile = JSON.parse(result.result.content[0].text);
+    expect(profile.lastUpdated).toBe("2026-12-30");
+    expect(profile.education.find((item: { id: string }) => item.id === "education:tum-management-and-technology").modules).toContainEqual(expect.objectContaining({ name: "Machine Learning for Business Analytics", grade: 1.7 }));
+    expect(profile.roles.find((item: { id: string }) => item.id === "role:recotech-intern").activities.join(" ")).toContain("four Excel import templates");
+    const projectResult = await (await rpc("tools/call", { name: "get_project_with_evidence", arguments: { projectIdOrSlug: "young-founders-fund" } })).json();
+    const project = JSON.parse(projectResult.result.content[0].text).project;
+    expect(project.metrics.map((metric: { value: number }) => metric.value)).toEqual([10719, 60, 13187, 31380, 11, 4316]);
+    expect(project.findings.some((fact: { statement: string }) => fact.statement.includes("does not establish continuous production use"))).toBe(true);
+  });
   it("works with the official Streamable HTTP MCP client", async () => {
     const client = new Client({ name: "integration-test", version: "1.0" });
     const transport = new StreamableHTTPClientTransport(new URL("https://mcp.johanneskask.com/mcp"), {
